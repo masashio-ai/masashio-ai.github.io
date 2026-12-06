@@ -98,14 +98,37 @@
   .facts{list-style:none;padding:0;margin:0 0 56px;display:flex;flex-wrap:wrap;gap:12px}
   .facts li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-size:14px;font-weight:500}
 
-  .cases{display:grid;gap:24px}
-  .case{background:#fff;border-radius:18px;padding:34px 36px;border:1px solid var(--line);display:grid;grid-template-columns:200px 1fr;gap:28px}
-  @media(max-width:760px){.case{grid-template-columns:1fr;gap:12px;padding:28px 24px}}
-  .case .no{font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:14px;letter-spacing:.2em}
-  .case h3{font-family:"Shippori Mincho B1",serif;font-size:21px;line-height:1.5;margin:6px 0 0;color:var(--navy)}
-  .case dl{margin:0;display:grid;grid-template-columns:6.5em 1fr;gap:10px 16px}
-  .case dt{font-size:13px;color:var(--sub);font-weight:700;padding-top:2px}
+  section.dark{background:radial-gradient(1200px 500px at 80% -10%,#2a3758 0%,transparent 60%),linear-gradient(160deg,#0f1626,#1a2440);color:#e9ecf3}
+  section.dark h2{color:#fff}
+  section.dark .label{color:var(--gold2)}
+  .lead-d{margin:0 0 36px;color:#aeb6c8;font-size:15px}
+  .cases{display:grid;gap:28px}
+  .case{display:grid;grid-template-columns:340px 1fr;border-radius:20px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+  @media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}
+  .case>*{min-width:0}
+  .case .vis{position:relative;padding:30px 30px 28px;color:#fff;background:linear-gradient(150deg,#1f2a44 0%,#141c30 70%);border-right:3px solid var(--gold);display:flex;flex-direction:column;justify-content:center;gap:14px}
+  @media(max-width:860px){.case .vis{border-right:0;border-bottom:3px solid var(--gold)}}
+  .case .vis::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(229,201,138,.18),transparent 70%)}
+  .case .no{font-family:"Shippori Mincho B1",serif;color:var(--gold2);font-size:13px;letter-spacing:.3em}
+  .stat{display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;gap:4px 10px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+  .stat small{grid-column:1/-1;font-size:12px;color:#aeb6c8;letter-spacing:.08em}
+  .stat span{font-size:20px;color:#8f98ad;text-decoration:line-through;text-decoration-color:rgba(229,201,138,.6)}
+  .stat i{font-style:normal;color:var(--gold)}
+  .stat b{font-family:"Shippori Mincho B1",serif;font-size:44px;line-height:1;color:var(--gold2)}
+  .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 6px;counter-reset:f}
+  .flow li{position:relative;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(229,201,138,.45);color:#f3ead6}
+  .flow li:last-child{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);border-color:transparent}
+  .flow li:not(:last-child)::after{content:"›";margin-left:8px;color:var(--gold)}
+  .cap-d{font-size:13px;color:#aeb6c8;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+  .case .body{padding:32px 36px}
+  @media(max-width:760px){.case .body{padding:26px 22px}}
+  .case .who{font-size:12px;letter-spacing:.12em;color:var(--gold);font-weight:700}
+  .case h3{font-family:"Shippori Mincho B1",serif;font-size:23px;line-height:1.5;margin:6px 0 16px;color:var(--navy)}
+  .case dl{margin:0;display:grid;grid-template-columns:7em 1fr;gap:10px 16px}
+  .case dt{font-size:13px;color:var(--sub);font-weight:700;padding-top:2px;border-left:3px solid var(--gold);padding-left:8px}
   .case dd{margin:0}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .tags span{font-size:12px;padding:4px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--sub)}
   .gain{display:flex;flex-wrap:wrap;gap:10px}
   .gain span{background:var(--paper);border-radius:10px;padding:8px 14px;font-weight:700}
   .gain b{color:var(--gold);font-family:"Shippori Mincho B1",serif;font-size:18px}
@@ -312,33 +335,63 @@
   </div>
 </section>
 
-<section id="cases">
+<section id="cases" class="dark">
   <div class="wrap">
     <div class="label">CASES</div>
     <h2>事例</h2>
+    <p class="lead-d">作例ではなく、実際の仕事です。お客さまの名前と中身は伏せています。</p>
     <div class="cases">
-      <div class="case">
-        <div><div class="no">CASE 01</div><h3>自分の仕事を、AIで回る形にした</h3></div>
-        <dl>
-          <dt>困りごと</dt><dd>本・講座・発信を、一人で全部作っていた</dd>
-          <dt>作ったもの</dt><dd>本の企画から入稿まで、Udemy講座の制作、毎日の発信を、手順とAIへの指示書にした</dd>
-          <dt>変わったこと</dt><dd class="gain"><span>Udemy講座1本　<b>3か月 → 2週間</b></span><span>Kindle本1冊　<b>2か月 → 1週間</b></span></dd>
-        </dl>
-      </div>
-      <div class="case">
-        <div><div class="no">CASE 02</div><h3>Udemyコースの制作代行（講師の方）</h3></div>
-        <dl>
-          <dt>困りごと</dt><dd>原稿はあるが、講座の形にする時間と手間がない</dd>
-          <dt>作ったもの</dt><dd>台本・スライド・ナレーション・動画・登録の一式</dd>
-        </dl>
-      </div>
-      <div class="case">
-        <div><div class="no">CASE 03</div><h3>スタッフのいる事業所の研修づくり（年間サポート）</h3></div>
-        <dl>
-          <dt>困りごと</dt><dd>毎年の研修の準備を、社長が一人で抱えていた</dd>
-          <dt>作ったもの</dt><dd>マニュアルから、職員が見て分かる研修動画</dd>
-        </dl>
-      </div>
+      <article class="case">
+        <div class="vis vis-num">
+          <div class="no">CASE 01</div>
+          <div class="stat"><small>Udemy講座1本</small><span>3か月</span><i>→</i><b>2週間</b></div>
+          <div class="stat"><small>Kindle本1冊</small><span>2か月</span><i>→</i><b>1週間</b></div>
+        </div>
+        <div class="body">
+          <div class="who">自分の仕事</div>
+          <h3>本・講座・発信づくりを、AIで回る形にした</h3>
+          <dl>
+            <dt>困りごと</dt><dd>本・講座・発信を、一人で全部作っていた</dd>
+            <dt>作ったもの</dt><dd>本の企画から入稿まで、Udemy講座の制作、毎日の発信を、手順とAIへの指示書にした</dd>
+            <dt>人が残した所</dt><dd>公開のボタン・文のOK・何を変えるか</dd>
+          </dl>
+          <div class="tags"><span>著書28冊</span><span>Udemy 5コース</span><span>受講者 約1,100人</span></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="vis vis-flow">
+          <div class="no">CASE 02</div>
+          <ol class="flow"><li>原稿</li><li>台本</li><li>スライド</li><li>AIの声</li><li>動画</li><li>登録の素材</li></ol>
+          <div class="cap-d">講師の方は、中身の確認と公開だけ</div>
+        </div>
+        <div class="body">
+          <div class="who">講師の方｜Udemyコースの制作代行</div>
+          <h3>原稿から、Udemyコース一式を作った</h3>
+          <dl>
+            <dt>困りごと</dt><dd>原稿はあるが、講座の形にする時間と手間がない</dd>
+            <dt>作ったもの</dt><dd>台本・スライド・ナレーション・動画・登録の素材の一式</dd>
+            <dt>講師の手間</dt><dd>顔出しなし。中身の確認と、Udemyでの公開</dd>
+          </dl>
+          <div class="tags"><span>顔出しなし</span><span>一式を代行</span><span>原稿の中身は載せていません</span></div>
+        </div>
+      </article>
+      <article class="case">
+        <div class="vis vis-flow">
+          <div class="no">CASE 03</div>
+          <ol class="flow"><li>マニュアル</li><li>台本</li><li>スライド</li><li>AIの声</li><li>研修動画</li></ol>
+          <div class="cap-d">作り方は、上の作例「研修動画」と同じ</div>
+        </div>
+        <div class="body">
+          <div class="who">スタッフのいる事業所｜年間サポート</div>
+          <h3>毎年の研修づくりを、引き受けている</h3>
+          <dl>
+            <dt>困りごと</dt><dd>毎年の研修の準備を、社長が一人で抱えていた</dd>
+            <dt>作ったもの</dt><dd>マニュアルから、職員が見て分かる研修動画</dd>
+            <dt>人が残した所</dt><dd>中身の正しさの確認は、事業所で</dd>
+          </dl>
+          <div class="tags"><span>年間サポート</span><span>研修動画</span><span>名前は伏せています</span></div>
+        </div>
+      </article>
     </div>
   </div>
 </section>
