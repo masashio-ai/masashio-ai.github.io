@@ -124,6 +124,33 @@
   .k-me .en{color:var(--gold2)}
   .k-me ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
   .k-me li{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px}
+  .prof{display:grid;grid-template-columns:330px minmax(0,1fr);gap:48px;align-items:start}
+  @media(max-width:860px){.prof{grid-template-columns:minmax(0,1fr);gap:32px}}
+  .prof-card{position:sticky;top:96px;background:linear-gradient(160deg,#1f2a44,#141c30);color:#fff;border-radius:22px;padding:34px 30px;border:1px solid rgba(229,201,138,.5);box-shadow:0 30px 60px -32px rgba(20,28,48,.6);overflow:hidden}
+  @media(max-width:860px){.prof-card{position:static}}
+  .prof-card::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(229,201,138,.2),transparent 70%)}
+  .prof-card .en{font-size:10px;letter-spacing:.32em;color:var(--gold2)}
+  .prof-card .nm{font-family:"Shippori Mincho B1",serif;font-size:40px;margin-top:10px;line-height:1.2}
+  .prof-card .ttl{font-size:14px;color:#cfd5e3;margin-top:4px}
+  .prof-card blockquote{margin:24px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.16);font-family:"Shippori Mincho B1",serif;font-size:21px;line-height:1.7;color:var(--gold2)}
+  .beliefs{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+  .beliefs .bh{font-size:12px;letter-spacing:.12em;color:#aeb6c8;margin-bottom:8px}
+  .beliefs ul{list-style:none;margin:0;padding:0}
+  .beliefs li{font-size:14px;padding:6px 0 6px 18px;position:relative;color:#e9ecf3}
+  .beliefs li::before{content:"";position:absolute;left:0;top:14px;width:8px;height:2px;background:var(--gold)}
+  .story-lead{font-size:12px;letter-spacing:.32em;color:var(--gold);font-weight:700;margin-bottom:18px}
+  .tl{list-style:none;margin:0;padding:0 0 0 34px;position:relative}
+  .tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold2),var(--gold) 70%,var(--navy))}
+  .tl li{position:relative;padding:0 0 34px}
+  .tl li::before{content:"";position:absolute;left:-31px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--gold)}
+  .tl .ch{display:flex;align-items:baseline;gap:14px}
+  .tl .ch span{font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:15px;letter-spacing:.14em}
+  .tl .ch h4{margin:0;font-family:"Shippori Mincho B1",serif;font-size:24px;color:var(--navy)}
+  .tl p{margin:8px 0 0;color:var(--ink);line-height:1.95}
+  .tl li.now{padding-bottom:0}
+  .tl li.now::before{width:20px;height:20px;left:-34px;top:5px;background:linear-gradient(135deg,var(--gold2),var(--gold));border:0;box-shadow:0 0 0 6px rgba(201,162,74,.18)}
+  .tl li.now p{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 22px}
+  .tl li.now b{display:block;font-family:"Shippori Mincho B1",serif;color:var(--navy);font-size:18px;margin:6px 0}
   .facts{list-style:none;padding:0;margin:0 0 56px;display:flex;flex-wrap:wrap;gap:12px}
   .facts li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-size:14px;font-weight:500}
 
@@ -428,12 +455,22 @@
   <div class="wrap">
     <div class="label">PROFILE</div>
     <h2>プロフィール</h2>
-    <div class="profile">
-      <div class="card"><div class="nm">まさしお</div><div class="ttl">AIしくみ化プロデューサー</div></div>
-      <div>
-        <p>会社員として働きながら、副業でKindle出版を始めました。2年続けて売れ始め、商業出版まで届きました。</p>
-        <p>本を書き続けるのとは違う形を考え、ノウハウを仕組みにしようとしたとき、AIに出会いました。本も講座も、ページや道具も、一人で作れる幅が一気に広がりました。</p>
-        <p>いまは、その経験をもとに、一人に張り付いた仕事を、AIで回る形にして人に渡す支援をしています。</p>
+    <div class="prof">
+      <aside class="prof-card">
+        <div class="en">AI SHIKUMIKA PRODUCER</div>
+        <div class="nm">まさしお</div>
+        <div class="ttl">AIしくみ化プロデューサー</div>
+        <blockquote>経験は古くない。<br>古いのは、活かし方だけ。</blockquote>
+        <div class="beliefs">
+          <div class="bh">大事にしていること</div>
+          <ul><li>AIは素材を出す係。判断するのは人</li><li>小さく試して、実際の反応で確かめる</li><li>渡す前に、相手の環境で一度通す</li></ul>
+        </div>
+      </aside>
+      <div class="story">
+        <div class="story-lead">STORY</div>
+        <ol class="tl"><li><div class="ch"><span>01</span><h4>八方ふさがり</h4></div><p>会社員として、頑張っても報われている実感がありませんでした。転職すれば年収は下がる。八方ふさがりの中で、副業を始めました。</p></li><li><div class="ch"><span>02</span><h4>続かなかった</h4></div><p>ブログは挫折。noteも続きませんでした。</p></li><li><div class="ch"><span>03</span><h4>2年</h4></div><p>Kindle出版だけは続けました。2年たって売れ始め、商業出版『爆速ビジネス・ライティング』（WAVE出版）まで届きました。いまは著書28冊です。</p></li><li><div class="ch"><span>04</span><h4>一人では無理</h4></div><p>本を書き続けるのも違う、と感じました。ノウハウを仕組みにしようとして、一人では無理だと思ったとき、AIを使うことを思いつきました。本も講座も、ページも道具も、驚くほどの精度で作れるようになりました。自分の幅が、一気に広がりました。</p></li><li><div class="ch"><span>05</span><h4>渡せた</h4></div><p>作った仕組みをスキルにして、1期生・2期生に渡しました。渡した相手が、自分で動かせた。手が空いた自分は、次を作れるようになりました。</p></li>
+          <li class="now"><div class="ch"><span>NOW</span><h4>いま</h4></div><p>一人に張り付いた仕事を、AIで回る形にして、人に渡す支援をしています。<b>「これ、私しかできないんですよ」を手放し、「自分には無理」を取り戻す。</b>経験を活かして、もう一度自分の足で立つ人の、第二の人生を応援しています。</p></li>
+        </ol>
       </div>
     </div>
   </div>
