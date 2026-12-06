@@ -127,6 +127,15 @@
   footer a{color:#cfd5e3;text-decoration:none}
   @media(max-width:760px){.eyebrow{display:none}.hero{padding-top:130px}.hero h1{line-height:1.5;font-size:28px;margin-top:0}.statement .quote{font-size:22px}}
   @media(max-width:760px){.band .t{font-size:11px}h2{font-size:24px}}
+  .samples{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:760px){.samples{grid-template-columns:1fr}}
+  .sample{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .sample video,.sample img{display:block;width:100%;height:auto;background:#eef0f4;border-bottom:1px solid var(--line)}
+  .sample .cap{padding:20px 24px 24px}
+  .sample .kind{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+  .sample h3{font-family:"Shippori Mincho B1",serif;font-size:20px;line-height:1.5;margin:4px 0 6px;color:var(--navy)}
+  .sample p{margin:0;font-size:14px;color:var(--sub)}
+  .sample-note{margin:28px 0 0;font-size:14px;color:var(--sub)}
 </style>
 </head>
 <body>
@@ -137,6 +146,7 @@
     <ul>
       <li><a href="#doors">サービス</a></li>
       <li><a href="#works">実績</a></li>
+      <li><a href="#samples">作例</a></li>
       <li><a href="#cases">事例</a></li>
       <li><a href="#profile">プロフィール</a></li>
       <li><a href="#contact">お問い合わせ</a></li>
@@ -251,7 +261,38 @@
   </div>
 </section>
 
-<section id="cases" class="alt">
+<section id="samples" class="alt">
+  <div class="wrap">
+    <div class="label">SAMPLES</div>
+    <h2>作れるものの例</h2>
+    <p style="margin:0 0 32px;color:var(--sub);">研修・書類・記録・連絡。事業所でよくある作業を、AIで回る形にした作例です。実物の一部をお見せします。</p>
+    <div class="samples">
+      <div class="sample">
+        <video controls preload="none" playsinline poster="samples/video.jpg"><source src="samples/video.mp4" type="video/mp4"></video>
+        <div class="cap"><div class="kind">研修動画</div><h3>マニュアル1枚を、スライドと声の研修動画に</h3><p>手洗いの手順を、AIの声のナレーションで。約40秒（音が出ます）</p></div>
+      </div>
+      <div class="sample">
+        <video controls preload="none" playsinline poster="samples/anime.jpg"><source src="samples/anime.mp4" type="video/mp4"></video>
+        <div class="cap"><div class="kind">アニメの研修動画</div><h3>場面を絵で見せる、安全研修の動画</h3><p>台車の押し方を、よい例・悪い例で。約40秒（音が出ます）</p></div>
+      </div>
+      <div class="sample">
+        <img src="samples/doc.jpg" alt="職員のメモから、ヒヤリハット報告の下書きを作った例" loading="lazy">
+        <div class="cap"><div class="kind">書類のひな形</div><h3>職員のメモから、報告書の下書きへ</h3><p>書いていない欄は推測で埋めず、「確かめること」として出します。</p></div>
+      </div>
+      <div class="sample">
+        <img src="samples/nippo.jpg" alt="ばらばらの日報を、週のまとめ1枚にした例" loading="lazy">
+        <div class="cap"><div class="kind">日報のまとめ</div><h3>ばらばらの日報を、週のまとめ1枚に</h3><p>社長が決めることは、分けて出します。</p></div>
+      </div>
+      <div class="sample">
+        <img src="samples/oshirase.jpg" alt="要点のメモから、ご家族へのお知らせ文を作った例" loading="lazy">
+        <div class="cap"><div class="kind">お知らせ文</div><h3>要点を入れるだけで、ご家族へのお知らせに</h3><p>日付と曜日は、最後に人が確かめます。</p></div>
+      </div>
+    </div>
+    <p class="sample-note">どれも、架空の会社・職場でつくった作例です。AIが作り、人が確かめます。</p>
+  </div>
+</section>
+
+<section id="cases">
   <div class="wrap">
     <div class="label">CASES</div>
     <h2>事例</h2>
@@ -282,7 +323,7 @@
   </div>
 </section>
 
-<section id="profile">
+<section id="profile" class="alt">
   <div class="wrap">
     <div class="label">PROFILE</div>
     <h2>プロフィール</h2>
