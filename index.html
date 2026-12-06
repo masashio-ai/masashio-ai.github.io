@@ -95,6 +95,35 @@
   .work-box li:last-child{border-bottom:none}
   .keep{margin-top:32px;background:var(--navy2);color:#e8ecf4;border-radius:16px;padding:28px 32px}
   .keep b{color:var(--gold2)}
+  .sys{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:860px){.sys{grid-template-columns:minmax(0,1fr)}}
+  .sys-panel{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(20,28,48,.45)}
+  .sys-head{display:flex;align-items:center;gap:20px;padding:24px 28px;background:linear-gradient(150deg,#1f2a44,#141c30);color:#fff;border-bottom:3px solid var(--gold);position:relative;overflow:hidden}
+  .sys-head::after{content:"";position:absolute;right:-50px;top:-50px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(229,201,138,.2),transparent 70%)}
+  .sys-head .cnt{font-family:"Shippori Mincho B1",serif;font-size:56px;line-height:1;color:var(--gold2)}
+  .sys-head .cnt small{font-size:18px;margin-left:2px;color:#cfd5e3}
+  .sys-head .en{font-size:11px;letter-spacing:.3em;color:var(--gold2)}
+  .sys-head h4{margin:4px 0 0;font-family:"Shippori Mincho B1",serif;font-size:20px;font-weight:700;color:#fff;letter-spacing:.02em}
+  .sys-list{list-style:none;margin:0;padding:18px 20px 22px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:520px){.sys-list{grid-template-columns:1fr}}
+  .sys-list li{display:flex;align-items:flex-start;gap:10px;background:var(--paper);border-radius:12px;padding:12px 14px;font-weight:500;font-size:14.5px;line-height:1.5;border:1px solid transparent;transition:.2s}
+  .sys-list li:hover{border-color:var(--gold);background:#fff}
+  .sys-list li i{font-style:normal;font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:13px;padding-top:2px;min-width:1.6em}
+  .keep-lead{margin:36px 0 14px;font-weight:700;color:var(--navy)}
+  .k-ai ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .k-ai li{background:#fff;border:1px solid #d9cdb0;color:var(--sub);font-size:13px;font-weight:700;padding:6px 13px;border-radius:999px}
+  .keep2{margin-top:0;display:grid;grid-template-columns:1fr auto 1.4fr;align-items:stretch;gap:18px}
+  @media(max-width:860px){.keep2{grid-template-columns:minmax(0,1fr)}.k-arrow{transform:rotate(90deg);justify-self:center}}
+  .k-side{border-radius:18px;padding:24px 28px}
+  .k-side .en{font-size:12px;letter-spacing:.3em;font-weight:700}
+  .k-side p{margin:6px 0 0;font-weight:700}
+  .k-ai{background:var(--paper);border:1px dashed #cdbf9c;color:var(--sub)}
+  .k-ai .en{color:var(--sub)}
+  .k-arrow{align-self:center;font-size:34px;color:var(--gold);font-weight:900}
+  .k-me{background:linear-gradient(150deg,#1f2a44,#141c30);color:#fff;border:1px solid var(--gold)}
+  .k-me .en{color:var(--gold2)}
+  .k-me ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .k-me li{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px}
   .facts{list-style:none;padding:0;margin:0 0 56px;display:flex;flex-wrap:wrap;gap:12px}
   .facts li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-size:14px;font-weight:500}
 
@@ -262,25 +291,24 @@
     <div class="label">MY SYSTEMS</div>
     <h2 style="margin-bottom:16px;">AIの仕組みにした、自分の仕事</h2>
     <p style="margin:0 0 32px;color:var(--sub);">「これ、私しかできないんですよ」と抱えていた仕事を、1つずつClaude Codeに移してきました。</p>
-    <div class="works">
-      <div class="work-box">
-        <h4>本業</h4>
-        <ul>
-          <li>資料作成</li><li>議事録作成</li><li>人が書いた資料のレビュー</li>
-          <li>タスク管理のダッシュボード</li><li>課題の抽出から対策案、共有まで</li><li>週報</li>
-        </ul>
+    <div class="sys">
+      <div class="sys-panel">
+        <div class="sys-head"><div class="cnt">6<small>つ</small></div><div><div class="en">DAY JOB</div><h4>本業で、AIに移した仕事</h4></div></div>
+        <ol class="sys-list"><li><i>01</i>資料作成</li><li><i>02</i>議事録作成</li><li><i>03</i>人が書いた資料のレビュー</li><li><i>04</i>タスク管理のダッシュボード</li><li><i>05</i>課題の抽出から対策案、共有まで</li><li><i>06</i>週報</li></ol>
       </div>
-      <div class="work-box">
-        <h4>副業</h4>
-        <ul>
-          <li>Kindle本の原稿づくり</li><li>Amazonの商品ページの画像と説明文</li>
-          <li>本を出すカテゴリーの調査</li><li>Udemy講座の動画づくり</li>
-          <li>X・note・メルマガの文章づくりと予約</li><li>毎朝の目標の確認</li>
-          <li>申し込みページの設定</li><li>事業の全体戦略の更新</li>
-        </ul>
+      <div class="sys-panel">
+        <div class="sys-head"><div class="cnt">8<small>つ</small></div><div><div class="en">MY BUSINESS</div><h4>副業で、AIに移した仕事</h4></div></div>
+        <ol class="sys-list"><li><i>01</i>Kindle本の原稿づくり</li><li><i>02</i>Amazonの商品ページの画像と説明文</li><li><i>03</i>本を出すカテゴリーの調査</li><li><i>04</i>Udemy講座の動画づくり</li><li><i>05</i>X・note・メルマガの文章づくりと予約</li><li><i>06</i>毎朝の目標の確認</li><li><i>07</i>申し込みページの設定</li><li><i>08</i>事業の全体戦略の更新</li></ol>
       </div>
     </div>
-    <div class="keep">全部をAIに渡したわけではありません。<b>ページを公開するボタン、投稿する文のOK、戦略で何を変えるか。</b>ここは今も、自分で決めています。</div>
+    <p class="keep-lead">全部をAIに渡したわけではありません。</p>
+    <div class="keep2">
+      <div class="k-side k-ai"><div class="en">AI</div><p>作る・調べる・まとめる・下書きする</p>
+        <ul><li>資料</li><li>原稿</li><li>画像</li><li>動画</li><li>調査</li><li>予約</li></ul></div>
+      <div class="k-arrow">→</div>
+      <div class="k-side k-me"><div class="en">HUMAN</div><p>ここは今も、自分で決めています</p>
+        <ul><li>ページを公開するボタン</li><li>投稿する文のOK</li><li>戦略で何を変えるか</li></ul></div>
+    </div>
   </div>
 </section>
 
