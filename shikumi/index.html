@@ -268,6 +268,10 @@
   .crumb{font-size:12px;color:#aeb6c8;margin-bottom:18px}
   .crumb a{color:var(--gold2);text-decoration:none}
   .hero h1.sub{font-size:clamp(28px,4.6vw,50px)}
+  footer .foot-links{display:flex;flex-wrap:wrap;gap:10px 18px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08)}
+  footer .foot-links a{color:#cfd5e3}
+  nav ul a,.logo{white-space:nowrap}
+  @media(max-width:1000px){nav ul{gap:18px}.logo span{display:none}}
 </style>
 </head>
 <body>
@@ -276,12 +280,13 @@
   <div class="wrap">
     <a class="logo" href="../">MASASHIO<span>AIしくみ化プロデューサー</span></a>
     <ul>
-      <li><a href="#uses">できること</a></li>
-      <li><a href="#samples">作例</a></li>
-      <li><a href="#flow">進め方</a></li>
-      <li><a href="#price">お試し</a></li>
-      <li><a href="#faq">よくある質問</a></li>
-      <li><a href="#contact">お問い合わせ</a></li>
+      <li><a href="../#kojin">個人向け</a></li>
+      <li><a href="../#houjin">法人向け</a></li>
+      <li><a href="../#samples">作例</a></li>
+      <li><a href="../#works">実績</a></li>
+      <li><a href="../#profile">プロフィール</a></li>
+      <li><a href="../#contact">お問い合わせ</a></li>
+      <li><a href="../zokujinka/">読みもの</a></li>
     </ul>
   </div>
 </nav>
@@ -294,7 +299,7 @@
     <p class="lead">毎年くり返す研修、読まれないマニュアル、毎回一から作る書類。社長の頭の中にある作業を、ほかの人やAIに渡せる形にしてお渡しします。作業は、こちらで行います。業種は問いません。</p>
     <div class="cta">
       <a class="btn btn-gold" href="#contact">相談する</a>
-      <a class="btn btn-ghost" href="#samples">作例を見る</a>
+      <a class="btn btn-ghost" href="../#samples">作例を見る</a>
     </div>
   </div>
 </header>
@@ -342,36 +347,13 @@
 
 <section id="samples">
   <div class="wrap">
-    <div class="label">SAMPLES</div>
-    <h2>作例</h2>
-    <p style="margin:0 0 32px;color:var(--sub);">実物の一部をお見せします。どれも、架空の事業所でつくった作例です。</p>
-    <div class="samples">
-      <div class="sample">
-        <video controls preload="none" playsinline poster="../samples/video.jpg"><source src="../samples/video.mp4" type="video/mp4"></video>
-        <div class="cap"><div class="kind">研修動画</div><h3>マニュアル1枚を、スライドと声の研修動画に</h3><p>手洗いの手順を、AIの声のナレーションで。約40秒（音が出ます）</p></div>
-      </div>
-      <div class="sample">
-        <video controls preload="none" playsinline poster="../samples/hinan.jpg"><source src="../samples/hinan.mp4" type="video/mp4"></video>
-        <div class="cap"><div class="kind">3Dの研修動画</div><h3>避難経路図を、3Dで歩いて分かる動画に</h3><p>火元・通らない廊下・逃げ道・集合場所を、順に。約30秒（音が出ます）</p></div>
-      </div>
-      <div class="sample">
-        <img src="../samples/manga.jpg" alt="手洗いのマニュアルを、4コマのマンガにした例" loading="lazy">
-        <div class="cap"><div class="kind">マンガ</div><h3>マニュアル1枚を、4コマのマンガに</h3><p>読んでも覚えていない手順を、場面と会話で。セリフは人が入れます。</p></div>
-      </div>
-      <div class="sample">
-        <img src="../samples/doc.jpg" alt="職員のメモから、ヒヤリハット報告の下書きを作った例" loading="lazy">
-        <div class="cap"><div class="kind">書類のひな形</div><h3>職員のメモから、報告書の下書きへ</h3><p>書いていない欄は推測で埋めず、「確かめること」として出します。</p></div>
-      </div>
-      <div class="sample">
-        <img src="../samples/book.jpg" alt="社長の話したメモを、新人向けの小冊子にした例" loading="lazy">
-        <div class="cap"><div class="kind">本・小冊子</div><h3>社長の話したメモを、新人向けの小冊子に</h3><p>毎回口で話していることを、1日ずつの章にして渡せる形に。</p></div>
-      </div>
-      <div class="sample">
-        <video controls preload="none" playsinline poster="../samples/cm.jpg"><source src="../samples/cm.mp4" type="video/mp4"></video>
-        <div class="cap"><div class="kind">CM</div><h3>職員募集のCMを、実写風の映像で</h3><p>映像はAIで作っています。約25秒（音が出ます）</p></div>
-      </div>
+    <div class="label">SAMPLES &amp; WORKS</div>
+    <h2>作例と実績</h2>
+    <p style="margin:0 0 28px;color:var(--sub);max-width:760px;">研修動画・アニメ・3D・マンガ・小冊子・CM など、作れるものの実物と、これまでの実績・事例は、紹介ページにまとめています。</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="../#samples">作例を見る</a>
+      <a class="btn btn-navy" href="../#works">実績・事例を見る</a>
     </div>
-    <p class="sample-note">ほかの作例は、<a href="../#samples">紹介ページの作例</a>にあります。AIが作り、人が確かめます。</p>
   </div>
 </section>
 
@@ -445,15 +427,6 @@
   </div>
 </section>
 
-<section class="dark">
-  <div class="wrap">
-    <div class="label">PROFILE</div>
-    <h2>作る人</h2>
-    <p style="max-width:760px;margin:0 0 28px;color:#cfd5e3;">まさしお（AIしくみ化プロデューサー）。著書28冊（Kindle 27冊・商業出版1冊『爆速ビジネス・ライティング』WAVE出版）。Udemyで5コースを公開し、約1,100人の方に受講いただいています。本・講座・研修動画づくりの経験と、AIで作業を仕組みにするやり方を使って、事業所の作業を「渡せる形」にしています。スタッフのいる事業所の年間サポートも行っています。</p>
-    <a class="btn btn-ghost" href="../#profile">プロフィールと事例を見る</a>
-  </div>
-</section>
-
 <section id="contact" class="contact">
   <div class="wrap">
     <div class="label">CONTACT</div>
@@ -465,8 +438,9 @@
 </section>
 
 <footer>
+  <div class="wrap foot-links"><a href="../#kojin">個人向け</a>　<a href="../#houjin">法人向け</a>　<a href="../#samples">作例</a>　<a href="../#works">実績</a>　<a href="../#profile">プロフィール</a>　<a href="../#contact">お問い合わせ</a>　<a href="../zokujinka/">読みもの</a></div>
   <div class="wrap">
-    <div>© まさしお｜AIしくみ化プロデューサー　<a href="../">紹介ページへ</a></div>
+    <div>© まさしお｜AIしくみ化プロデューサー</div>
     <div><a href="https://x.com/masashi20555444">X（@masashi20555444）</a></div>
   </div>
 </footer>
