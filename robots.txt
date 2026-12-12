@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masashio-ai.github.io/sitemap.xml
