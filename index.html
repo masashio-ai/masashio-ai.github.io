@@ -224,6 +224,32 @@
   .sample h3{font-family:"Shippori Mincho B1",serif;font-size:20px;line-height:1.5;margin:4px 0 6px;color:var(--navy)}
   .sample p{margin:0;font-size:14px;color:var(--sub)}
   .sample-note{margin:28px 0 0;font-size:14px;color:var(--sub)}
+  .guide{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(150deg,#1f2a44,#141c30);color:#fff;border-radius:18px;padding:26px 30px;text-decoration:none;border:1px solid rgba(229,201,138,.5);box-shadow:0 20px 44px -26px rgba(20,28,48,.55);transition:.2s}
+  .guide:hover{transform:translateY(-2px);box-shadow:0 26px 50px -26px rgba(20,28,48,.7)}
+  .guide .g-txt{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1 1 320px}
+  .guide .g-k{font-size:11px;letter-spacing:.3em;color:var(--gold2);font-weight:700}
+  .guide b{font-family:"Shippori Mincho B1",serif;font-size:clamp(19px,2.4vw,24px);line-height:1.5;color:#fff}
+  .guide .g-s{font-size:14px;color:#cfd5e3}
+  .guide .g-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);white-space:nowrap}
+  .guide .g-btn::after{content:"→";font-weight:400}
+  nav ul a{white-space:nowrap}
+  .logo{white-space:nowrap}
+  @media(max-width:1000px){nav ul{gap:18px}.logo span{display:none}}
+  @media(max-width:640px){.guide{padding:22px 20px}.guide .g-btn{width:100%;justify-content:center}}
+  .quick{background:linear-gradient(180deg,#141c30 0,#141c30 50%,var(--navy2) 50%);padding:0 0 34px}
+  .quick .wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;transform:translateY(-70px);margin-bottom:-70px}
+  @media(max-width:760px){.quick .wrap{grid-template-columns:minmax(0,1fr);gap:16px;transform:translateY(-24px);margin-bottom:-24px}}
+  .q-card{position:relative;display:flex;flex-direction:column;gap:6px;background:#fff;color:var(--ink);text-decoration:none;border-radius:20px;padding:30px 32px 28px;border-top:6px solid var(--navy2);box-shadow:0 28px 60px -24px rgba(0,0,0,.55);transition:.2s}
+  .q-card:hover{transform:translateY(-3px);box-shadow:0 34px 66px -24px rgba(0,0,0,.65)}
+  .q-card.q-gold{border-top-color:var(--gold)}
+  .q-for{font-size:13px;color:var(--sub);letter-spacing:.06em;font-weight:700}
+  .q-title{font-family:"Shippori Mincho B1",serif;font-size:clamp(24px,3vw,32px);line-height:1.35;color:var(--navy);font-weight:800}
+  .q-desc{font-size:15px;color:var(--ink);line-height:1.8}
+  .q-go{margin-top:14px;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:16px;background:var(--navy2);color:#fff}
+  .q-gold .q-go{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy)}
+  .q-go::after{content:"→";font-weight:400}
+  @media(max-width:760px){.q-card{padding:24px 22px}.q-go{align-self:stretch;justify-content:center}}
+  @media(min-width:761px){.hero{padding:140px 0 110px}}
 </style>
 </head>
 <body>
@@ -233,6 +259,7 @@
     <a class="logo" href="#">MASASHIO<span>AIしくみ化プロデューサー</span></a>
     <ul>
       <li><a href="#doors">サービス</a></li>
+      <li><a href="zokujinka/">属人化の解消</a></li>
       <li><a href="#works">実績</a></li>
       <li><a href="#samples">作例</a></li>
       <li><a href="#cases">事例</a></li>
@@ -254,6 +281,23 @@
   </div>
 </header>
 
+<div class="quick">
+  <div class="wrap">
+    <a class="q-card q-gold" href="shikumi/">
+      <span class="q-for">スタッフのいる事業所の社長へ</span>
+      <span class="q-title">事業所向けの支援</span>
+      <span class="q-desc">研修動画・マニュアル・書類を、AIで回る形に。お試しは1つから。</span>
+      <span class="q-go">くわしく見る</span>
+    </a>
+    <a class="q-card" href="zokujinka/">
+      <span class="q-for">読みもの</span>
+      <span class="q-title">業務の属人化を解消する</span>
+      <span class="q-desc">あの人が辞めたら止まる仕事を、渡せる形にする手順。</span>
+      <span class="q-go">手順を読む</span>
+    </a>
+  </div>
+</div>
+
 <div class="band">
   <div class="wrap">
     <div class="s"><div class="n">28<small>冊</small></div><div class="t">著書（商業出版1冊）</div></div>
@@ -273,7 +317,10 @@
       <div class="pain">AIを使ってみたいが、自分の仕事のどこに使えばいいか分からない</div>
       <div class="pain">あの人が休むと止まる仕事がある</div>
     </div>
-    <p class="sample-note">一人に張り付いた仕事を渡す手順は、<a href="zokujinka/">「業務の属人化を解消する」</a>にまとめています。</p>
+    <a class="guide" href="zokujinka/">
+      <span class="g-txt"><span class="g-k">GUIDE</span><b>あの人が辞めたら止まる仕事を、渡せる形に。</b><span class="g-s">業務の属人化を解消する手順を、4段でまとめました。</span></span>
+      <span class="g-btn">手順を読む</span>
+    </a>
   </div>
 </section>
 
