@@ -250,6 +250,13 @@
   .q-go::after{content:"→";font-weight:400}
   @media(max-width:760px){.q-card{padding:24px 22px}.q-go{align-self:stretch;justify-content:center}}
   @media(min-width:761px){.hero{padding:140px 0 110px}}
+  footer .foot-links{display:flex;flex-wrap:wrap;gap:10px 18px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08)}
+  footer .foot-links a{color:#cfd5e3}
+  nav ul a,.logo{white-space:nowrap}
+  @media(max-width:1000px){nav ul{gap:18px}.logo span{display:none}}
+  .door-list{list-style:none;margin:-14px 0 28px;padding:0}
+  .door-list li{position:relative;padding:6px 0 6px 18px;font-size:14.5px;color:var(--sub);line-height:1.7}
+  .door-list li::before{content:"";position:absolute;left:0;top:17px;width:8px;height:2px;background:var(--gold)}
 </style>
 </head>
 <body>
@@ -258,13 +265,13 @@
   <div class="wrap">
     <a class="logo" href="#">MASASHIO<span>AIしくみ化プロデューサー</span></a>
     <ul>
-      <li><a href="#doors">サービス</a></li>
-      <li><a href="zokujinka/">属人化の解消</a></li>
-      <li><a href="#works">実績</a></li>
+      <li><a href="#kojin">個人向け</a></li>
+      <li><a href="#houjin">法人向け</a></li>
       <li><a href="#samples">作例</a></li>
-      <li><a href="#cases">事例</a></li>
+      <li><a href="#works">実績</a></li>
       <li><a href="#profile">プロフィール</a></li>
       <li><a href="#contact">お問い合わせ</a></li>
+      <li><a href="zokujinka/">読みもの</a></li>
     </ul>
   </div>
 </nav>
@@ -276,127 +283,37 @@
     <p class="lead">一人に張り付いた仕事を、AIで回る形にして、人に渡せるようにします。</p>
     <div class="cta">
       <a class="btn btn-gold" href="#contact">相談する</a>
-      <a class="btn btn-ghost" href="#doors">サービスを見る</a>
+      <a class="btn btn-ghost" href="#service">サービスを見る</a>
     </div>
   </div>
 </header>
 
-<div class="quick">
-  <div class="wrap">
-    <a class="q-card q-gold" href="shikumi/">
-      <span class="q-for">スタッフのいる事業所の社長へ</span>
-      <span class="q-title">事業所向けの支援</span>
-      <span class="q-desc">研修動画・マニュアル・書類を、AIで回る形に。お試しは1つから。</span>
-      <span class="q-go">くわしく見る</span>
-    </a>
-    <a class="q-card" href="zokujinka/">
-      <span class="q-for">読みもの</span>
-      <span class="q-title">業務の属人化を解消する</span>
-      <span class="q-desc">あの人が辞めたら止まる仕事を、渡せる形にする手順。</span>
-      <span class="q-go">手順を読む</span>
-    </a>
-  </div>
-</div>
-
-<div class="band">
-  <div class="wrap">
-    <div class="s"><div class="n">28<small>冊</small></div><div class="t">著書（商業出版1冊）</div></div>
-    <div class="s"><div class="n">5<small>コース</small></div><div class="t">Udemy 受講者 約1,100人</div></div>
-    <div class="s"><div class="n">★4.8</div><div class="t">出版パッケージ 販売27件</div></div>
-    <div class="s"><div class="n">2<small>週間</small></div><div class="t">講座1本の制作（以前は3か月）</div></div>
-  </div>
-</div>
-
-<section class="alt">
-  <div class="wrap">
-    <div class="label">PROBLEM</div>
-    <h2>こんなことで、困っていませんか</h2>
-    <div class="pains">
-      <div class="pain">同じ説明や書類を、毎回一から作っている</div>
-      <div class="pain">「自分がやった方が早い」仕事が、いつのまにか増えている</div>
-      <div class="pain">AIを使ってみたいが、自分の仕事のどこに使えばいいか分からない</div>
-      <div class="pain">あの人が休むと止まる仕事がある</div>
-    </div>
-    <a class="guide" href="zokujinka/">
-      <span class="g-txt"><span class="g-k">GUIDE</span><b>あの人が辞めたら止まる仕事を、渡せる形に。</b><span class="g-s">業務の属人化を解消する手順を、4段でまとめました。</span></span>
-      <span class="g-btn">手順を読む</span>
-    </a>
-  </div>
-</section>
-
-<section>
-  <div class="wrap statement">
-    <div class="quote">経験は古くありません。<br>古いのは、<span class="nw">活かし方だけです。</span></div>
-    <div>
-      <div class="label">WHY</div>
-      <h2 style="margin-bottom:20px;">足りないのは、時間でも才能でもありません</h2>
-      <p>仕事が「その人の頭の中」にあって、ほかの人やAIに渡せる形になっていないだけです。</p>
-    </div>
-  </div>
-</section>
-
-<section id="doors" class="alt">
+<section id="service" class="alt">
   <div class="wrap">
     <div class="label">SERVICE</div>
-    <h2>入り口は、2つあります</h2>
+    <h2>サービスは、2つあります</h2>
     <div class="doors">
-      <div class="door">
-        <div class="for">一人でやっている方へ</div>
+      <div class="door" id="kojin">
+        <div class="for">個人向け｜一人でやっている方へ</div>
         <h3>体験コース</h3>
         <div class="tag">自分でできるようになる</div>
-        <p>あなたの仕事を1つ、AIで回る形にして、自分で動かせるところまで一緒に進めます。1か月・少人数です。</p>
+        <p>あなたの仕事を1つ、AIで回る形にして、自分で動かせるところまで一緒に進めます。</p>
+        <ul class="door-list"><li>1か月・面談2回・少人数</li><li>最初の仕組みは私が作ってみます。動かして直していくのは、ご本人です</li><li>Claude Code の導入も、面談で一緒に進めます</li></ul>
         <a class="btn btn-navy" href="https://masashio.net/p/r/z6fMRZPi">体験コースを見る</a>
       </div>
-      <div class="door gold">
-        <div class="for">スタッフのいる事業所の社長へ</div>
+      <div class="door gold" id="houjin">
+        <div class="for">法人向け｜スタッフのいる事業所の社長へ</div>
         <h3>仕組みづくりの支援</h3>
         <div class="tag">任せる</div>
-        <p>研修・書類・記録・連絡など、社長が抱えている作業を1つずつ、AIで回る形にします。作業は、こちらで行います。</p>
+        <p>研修・書類・記録・連絡など、社長が抱えている作業を1つずつ、AIで回る形にします。</p>
+        <ul class="door-list"><li>研修動画・マニュアル・書類のひな形・日報のまとめ・お知らせ文・職員募集の動画</li><li>作業は、こちらで行います</li><li>お試しは1つから（20,000円・税込）</li></ul>
         <a class="btn btn-gold" href="shikumi/">くわしく見る</a>
       </div>
     </div>
   </div>
 </section>
 
-<section id="works">
-  <div class="wrap">
-    <div class="label">WORKS</div>
-    <h2>実績</h2>
-    <ul class="facts">
-      <li>著書28冊（Kindle 27冊・商業出版1冊）</li>
-      <li>『爆速ビジネス・ライティング』（WAVE出版）</li>
-      <li>Udemy 5コース・受講者 約1,100人</li>
-      <li>出版パッケージ（AIの道具）★4.8・販売27件</li>
-      <li>AI出版プロデュース 4名</li>
-      <li>Udemyコースの制作代行</li>
-      <li>スタッフのいる事業所の年間サポート</li>
-    </ul>
-
-    <div class="label">MY SYSTEMS</div>
-    <h2 style="margin-bottom:16px;">AIの仕組みにした、自分の仕事</h2>
-    <p style="margin:0 0 32px;color:var(--sub);">「これ、私しかできないんですよ」と抱えていた仕事を、1つずつClaude Codeに移してきました。</p>
-    <div class="sys">
-      <div class="sys-panel">
-        <div class="sys-head"><div class="cnt">6<small>つ</small></div><div><div class="en">DAY JOB</div><h4>本業で、AIに移した仕事</h4></div></div>
-        <ol class="sys-list"><li><i>01</i>資料作成</li><li><i>02</i>議事録作成</li><li><i>03</i>人が書いた資料のレビュー</li><li><i>04</i>タスク管理のダッシュボード</li><li><i>05</i>課題の抽出から対策案、共有まで</li><li><i>06</i>週報</li></ol>
-      </div>
-      <div class="sys-panel">
-        <div class="sys-head"><div class="cnt">8<small>つ</small></div><div><div class="en">MY BUSINESS</div><h4>副業で、AIに移した仕事</h4></div></div>
-        <ol class="sys-list"><li><i>01</i>Kindle本の原稿づくり</li><li><i>02</i>Amazonの商品ページの画像と説明文</li><li><i>03</i>本を出すカテゴリーの調査</li><li><i>04</i>Udemy講座の動画づくり</li><li><i>05</i>X・note・メルマガの文章づくりと予約</li><li><i>06</i>毎朝の目標の確認</li><li><i>07</i>申し込みページの設定</li><li><i>08</i>事業の全体戦略の更新</li></ol>
-      </div>
-    </div>
-    <p class="keep-lead">全部をAIに渡したわけではありません。</p>
-    <div class="keep2">
-      <div class="k-side k-ai"><div class="en">AI</div><p>作る・調べる・まとめる・下書きする</p>
-        <ul><li>資料</li><li>原稿</li><li>画像</li><li>動画</li><li>調査</li><li>予約</li></ul></div>
-      <div class="k-arrow">→</div>
-      <div class="k-side k-me"><div class="en">HUMAN</div><p>ここは今も、自分で決めています</p>
-        <ul><li>ページを公開するボタン</li><li>投稿する文のOK</li><li>戦略で何を変えるか</li></ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="samples" class="alt">
+<section id="samples">
   <div class="wrap">
     <div class="label">SAMPLES</div>
     <h2>作れるものの例</h2>
@@ -444,6 +361,53 @@
       </div>
     </div>
     <p class="sample-note">どれも、架空の会社・職場でつくった作例です。AIが作り、人が確かめます。</p>
+  </div>
+</section>
+
+<div class="band" id="works">
+  <div class="wrap">
+    <div class="s"><div class="n">28<small>冊</small></div><div class="t">著書（商業出版1冊）</div></div>
+    <div class="s"><div class="n">5<small>コース</small></div><div class="t">Udemy 受講者 約1,100人</div></div>
+    <div class="s"><div class="n">★4.8</div><div class="t">出版パッケージ 販売27件</div></div>
+    <div class="s"><div class="n">2<small>週間</small></div><div class="t">講座1本の制作（以前は3か月）</div></div>
+  </div>
+</div>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="label">WORKS</div>
+    <h2>実績</h2>
+    <ul class="facts">
+      <li>著書28冊（Kindle 27冊・商業出版1冊）</li>
+      <li>『爆速ビジネス・ライティング』（WAVE出版）</li>
+      <li>Udemy 5コース・受講者 約1,100人</li>
+      <li>出版パッケージ（AIの道具）★4.8・販売27件</li>
+      <li>AI出版プロデュース 4名</li>
+      <li>Udemyコースの制作代行</li>
+      <li>スタッフのいる事業所の年間サポート</li>
+    </ul>
+
+    <div class="label">MY SYSTEMS</div>
+    <h2 style="margin-bottom:16px;">AIの仕組みにした、自分の仕事</h2>
+    <p style="margin:0 0 32px;color:var(--sub);">「これ、私しかできないんですよ」と抱えていた仕事を、1つずつClaude Codeに移してきました。</p>
+    <div class="sys">
+      <div class="sys-panel">
+        <div class="sys-head"><div class="cnt">6<small>つ</small></div><div><div class="en">DAY JOB</div><h4>本業で、AIに移した仕事</h4></div></div>
+        <ol class="sys-list"><li><i>01</i>資料作成</li><li><i>02</i>議事録作成</li><li><i>03</i>人が書いた資料のレビュー</li><li><i>04</i>タスク管理のダッシュボード</li><li><i>05</i>課題の抽出から対策案、共有まで</li><li><i>06</i>週報</li></ol>
+      </div>
+      <div class="sys-panel">
+        <div class="sys-head"><div class="cnt">8<small>つ</small></div><div><div class="en">MY BUSINESS</div><h4>副業で、AIに移した仕事</h4></div></div>
+        <ol class="sys-list"><li><i>01</i>Kindle本の原稿づくり</li><li><i>02</i>Amazonの商品ページの画像と説明文</li><li><i>03</i>本を出すカテゴリーの調査</li><li><i>04</i>Udemy講座の動画づくり</li><li><i>05</i>X・note・メルマガの文章づくりと予約</li><li><i>06</i>毎朝の目標の確認</li><li><i>07</i>申し込みページの設定</li><li><i>08</i>事業の全体戦略の更新</li></ol>
+      </div>
+    </div>
+    <p class="keep-lead">全部をAIに渡したわけではありません。</p>
+    <div class="keep2">
+      <div class="k-side k-ai"><div class="en">AI</div><p>作る・調べる・まとめる・下書きする</p>
+        <ul><li>資料</li><li>原稿</li><li>画像</li><li>動画</li><li>調査</li><li>予約</li></ul></div>
+      <div class="k-arrow">→</div>
+      <div class="k-side k-me"><div class="en">HUMAN</div><p>ここは今も、自分で決めています</p>
+        <ul><li>ページを公開するボタン</li><li>投稿する文のOK</li><li>戦略で何を変えるか</li></ul></div>
+    </div>
   </div>
 </section>
 
@@ -544,6 +508,7 @@
 </section>
 
 <footer>
+  <div class="wrap foot-links"><a href="#kojin">個人向け</a>　<a href="#houjin">法人向け</a>　<a href="#samples">作例</a>　<a href="#works">実績</a>　<a href="#profile">プロフィール</a>　<a href="#contact">お問い合わせ</a>　<a href="zokujinka/">読みもの</a></div>
   <div class="wrap">
     <div>© まさしお｜AIしくみ化プロデューサー</div>
     <div><a href="https://x.com/masashi20555444">X（@masashi20555444）</a></div>
