@@ -267,6 +267,18 @@
   #service .door{border-top:0;padding-top:40px}
   @media(max-width:760px){.door .aud{margin:-40px -24px 22px;padding:18px 24px 16px}#service .door{padding-left:24px;padding-right:24px}}
   #service .door h3{line-height:1.45;margin-bottom:10px}
+  .kind-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;margin:2px 0 18px}
+  .kind{display:inline-block;font-size:15px;font-weight:900;letter-spacing:.12em;padding:6px 16px;border-radius:8px}
+  .kind-support{background:#e9edf6;color:var(--navy2);border:2px solid var(--navy2)}
+  .kind-daikou{background:#fbf3e1;color:#7a5a12;border:2px solid var(--gold)}
+  .kind-txt{font-weight:700;color:var(--navy);font-size:14.5px;white-space:nowrap}
+  @media(max-width:520px){.kind-txt{white-space:normal}}
+  .facts2{display:grid;grid-template-columns:7.5em 1fr;gap:10px 14px;margin:0 0 28px;padding:18px 0 0;border-top:1px solid var(--line)}
+  .facts2 dt{font-size:13px;color:var(--sub);font-weight:700;border-left:3px solid var(--gold);padding-left:8px;line-height:1.6}
+  .facts2 dd{margin:0;font-size:14.5px;line-height:1.6}
+  .facts2 dd b{font-family:"Shippori Mincho B1",serif;font-size:22px;color:var(--navy)}
+  .facts2 dd small{display:block;font-size:12.5px;color:var(--sub)}
+  @media(max-width:520px){.facts2{grid-template-columns:minmax(0,1fr);gap:2px}.facts2 dd{margin-bottom:10px}}
 </style>
 </head>
 <body>
@@ -306,17 +318,27 @@
       <div class="door" id="kojin">
         <div class="aud aud-kojin"><span class="aud-en">FOR INDIVIDUALS</span><span class="aud-big">個人向け</span><span class="aud-sub">一人でやっている方へ</span></div>
         <h3>自分の仕事を、<span class="nw">AIで回す体験コース</span></h3>
-        <div class="tag">自分でできるようになる</div>
+        <div class="kind-row"><span class="kind kind-support">作業支援</span><span class="kind-txt">作るのは、ご本人です</span></div>
         <p>あなたの仕事を1つ、AIで回る形にして、自分で動かせるところまで一緒に進めます。</p>
-        <ul class="door-list"><li>1か月・面談2回・少人数</li><li>最初の仕組みは私が作ってみます。動かして直していくのは、ご本人です</li><li>Claude Code の導入も、面談で一緒に進めます</li></ul>
+        <dl class="facts2">
+          <dt>費用</dt><dd><b>5,000円</b>（税込）<small>別に Claude の Pro 以上の契約（月20ドル）が要ります</small></dd>
+          <dt>期間</dt><dd>1か月・面談2回・少人数</dd>
+          <dt>私がすること</dt><dd>最初の仕組みを作ってみる／面談で導入と直し方を一緒に</dd>
+          <dt>ご本人がすること</dt><dd>素材を出す・決める所を決める・動かして直す</dd>
+        </dl>
         <a class="btn btn-navy" href="https://masashio.net/p/r/z6fMRZPi">体験コースを見る</a>
       </div>
       <div class="door gold" id="houjin">
         <div class="aud aud-houjin"><span class="aud-en">FOR BUSINESS</span><span class="aud-big">法人向け</span><span class="aud-sub">スタッフのいる事業所の社長へ</span></div>
         <h3>事業所の作業を、<span class="nw">AIに任せる体験コース</span></h3>
-        <div class="tag">任せる</div>
-        <p>研修・書類・記録・連絡など、社長が抱えている作業を1つずつ、AIで回る形にします。</p>
-        <ul class="door-list"><li>研修動画・マニュアル・書類のひな形・日報のまとめ・お知らせ文・職員募集の動画</li><li>作業は、こちらで行います</li><li>まずは作業1つから（20,000円・税込）</li></ul>
+        <div class="kind-row"><span class="kind kind-daikou">代行</span><span class="kind-txt">作るのは、私です</span></div>
+        <p>研修・書類・記録・連絡など、社長が抱えている作業を1つ、AIで回る形にしてお渡しします。</p>
+        <dl class="facts2">
+          <dt>費用</dt><dd><b>20,000円</b>（税込）<small>1事業所1回・作業1つ</small></dd>
+          <dt>期間</dt><dd>資料がそろってから14日ほど</dd>
+          <dt>私がすること</dt><dd>作る・形を先に見せる・お届けのあと1回直す</dd>
+          <dt>社長がすること</dt><dd>困りごとと資料を出す・中身の正しさを確かめる</dd>
+        </dl>
         <a class="btn btn-gold" href="shikumi/">くわしく見る</a>
       </div>
     </div>
