@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>業務の属人化を解消する｜引き継ぎ資料が作れない職場で、仕事を渡せる形にする手順｜まさしお</title>
+<meta name="description" content="「あの人が辞めたら止まる」「休むと誰も分からない」。業務の属人化の原因と、解消の手順を4段で。引き継ぎ資料だけでは解けない理由と、AIに渡す所・人に残す所の分け方。小さな事業所のご相談も受けています。">
+<link rel="canonical" href="https://masashio-ai.github.io/zokujinka/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://masashio-ai.github.io/zokujinka/">
+<meta property="og:title" content="あの人が辞めたら止まる仕事を、渡せる形に｜業務の属人化を解消する手順">
+<meta property="og:description" content="業務の属人化の原因と、解消の手順を4段で。引き継ぎ資料だけでは解けない理由と、AIに渡す所・人に残す所の分け方。">
+<meta property="og:image" content="https://masashio-ai.github.io/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho+B1:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#141c30; --navy2:#1f2a44; --ink:#22293a; --sub:#5b6478;
+    --gold:#c9a24a; --gold2:#e5c98a; --paper:#f7f4ee; --line:#e6e0d3;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Noto Sans JP","Yu Gothic UI","Meiryo",sans-serif;color:var(--ink);background:#fff;line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .nw{white-space:nowrap}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+  .serif{font-family:"Shippori Mincho B1","Yu Mincho",serif}
+
+  /* nav */
+  nav{position:absolute;top:0;left:0;right:0;z-index:5}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:76px}
+  .logo{color:#fff;font-weight:700;letter-spacing:.12em;font-size:15px;text-decoration:none}
+  .logo span{color:var(--gold2);font-weight:500;margin-left:10px;font-size:12px;letter-spacing:.18em}
+  nav ul{list-style:none;display:flex;gap:28px;margin:0;padding:0}
+  nav ul a{color:#cfd5e3;text-decoration:none;font-size:13px;letter-spacing:.12em}
+  nav ul a:hover{color:#fff}
+  @media(max-width:760px){nav ul{display:none}}
+
+  /* hero */
+  .hero{position:relative;background:radial-gradient(1200px 600px at 85% -10%,#2b3a63 0%,transparent 60%),linear-gradient(160deg,#101727 0%,#18223a 55%,#141c30 100%);color:#fff;padding:170px 0 120px;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border:1px solid rgba(201,162,74,.35);border-radius:50%}
+  .hero::before{content:"";position:absolute;right:40px;bottom:-60px;width:300px;height:300px;border:1px solid rgba(201,162,74,.2);border-radius:50%}
+  .eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.32em;color:var(--gold2);font-weight:500}
+  .eyebrow::before{content:"";width:42px;height:1px;background:var(--gold)}
+  .hero h1{font-family:"Shippori Mincho B1","Yu Mincho",serif;font-weight:800;font-size:clamp(32px,5.4vw,60px);line-height:1.45;margin:28px 0 28px;letter-spacing:.02em}
+  .hero h1 em{font-style:normal;color:var(--gold2)}
+  .hero p.lead{font-size:clamp(15px,1.9vw,18px);color:#d6dbe6;max-width:620px;margin:0 0 44px}
+  .cta{display:flex;gap:16px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.06em;transition:.2s}
+  .btn::after{content:"→";font-weight:400}
+  .btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy)}
+  .btn-gold:hover{filter:brightness(1.06);transform:translateY(-1px)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .btn-navy{background:var(--navy2);color:#fff}
+  .btn-navy:hover{background:#2a3858}
+
+  /* stats band */
+  .band{background:var(--navy2);color:#fff}
+  .band .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .band .s{padding:30px 12px;text-align:center;border-left:1px solid rgba(255,255,255,.08)}
+  .band .s:first-child{border-left:none}
+  .band .n{font-family:"Shippori Mincho B1",serif;font-size:34px;color:var(--gold2);line-height:1.2}
+  .band .n small{font-size:16px;margin-left:2px}
+  .band .t{font-size:12px;color:#b9c1d3;letter-spacing:.08em;margin-top:6px}
+  @media(max-width:760px){.band .wrap{grid-template-columns:1fr 1fr}.band .s:nth-child(3){border-left:none}}
+
+  /* sections */
+  section{padding:110px 0}
+  .alt{background:var(--paper)}
+  .label{font-size:12px;letter-spacing:.32em;color:var(--gold);font-weight:700}
+  h2{font-family:"Shippori Mincho B1","Yu Mincho",serif;font-weight:800;font-size:clamp(26px,3.6vw,38px);line-height:1.5;margin:14px 0 40px;color:var(--navy)}
+
+  .pains{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:760px){.pains{grid-template-columns:1fr}}
+  .pain{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px 22px 60px;position:relative;font-weight:500}
+  .pain::before{content:"";position:absolute;left:24px;top:30px;width:18px;height:2px;background:var(--gold)}
+
+  .statement{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+  @media(max-width:760px){.statement{grid-template-columns:1fr;gap:28px}}
+  .statement .quote{font-family:"Shippori Mincho B1",serif;font-size:clamp(24px,3.2vw,34px);line-height:1.6;color:var(--navy);border-left:3px solid var(--gold);padding-left:28px}
+  .statement p{color:var(--sub);margin:0 0 14px}
+
+  .doors{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:760px){.doors{grid-template-columns:1fr}}
+  .door{background:#fff;border-radius:20px;padding:40px 36px;box-shadow:0 20px 50px -24px rgba(20,28,48,.35);display:flex;flex-direction:column;border-top:4px solid var(--navy2)}
+  .door.gold{border-top-color:var(--gold)}
+  .door .for{font-size:13px;color:var(--sub);letter-spacing:.08em}
+  .door h3{font-family:"Shippori Mincho B1",serif;font-size:28px;margin:8px 0 6px;color:var(--navy)}
+  .door .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.12em;margin-bottom:18px}
+  .door p{margin:0 0 30px;color:var(--ink)}
+  .door .btn{margin-top:auto;align-self:flex-start}
+
+  .works{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:760px){.works{grid-template-columns:1fr}}
+  .work-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 32px}
+  .work-box h4{margin:0 0 14px;font-size:13px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+  .work-box ul{margin:0;padding:0;list-style:none}
+  .work-box li{padding:9px 0;border-bottom:1px solid #f0ebe0;font-weight:500}
+  .work-box li:last-child{border-bottom:none}
+  .keep{margin-top:32px;background:var(--navy2);color:#e8ecf4;border-radius:16px;padding:28px 32px}
+  .keep b{color:var(--gold2)}
+  .sys{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:860px){.sys{grid-template-columns:minmax(0,1fr)}}
+  .sys-panel{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(20,28,48,.45)}
+  .sys-head{display:flex;align-items:center;gap:20px;padding:24px 28px;background:linear-gradient(150deg,#1f2a44,#141c30);color:#fff;border-bottom:3px solid var(--gold);position:relative;overflow:hidden}
+  .sys-head::after{content:"";position:absolute;right:-50px;top:-50px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(229,201,138,.2),transparent 70%)}
+  .sys-head .cnt{font-family:"Shippori Mincho B1",serif;font-size:56px;line-height:1;color:var(--gold2)}
+  .sys-head .cnt small{font-size:18px;margin-left:2px;color:#cfd5e3}
+  .sys-head .en{font-size:11px;letter-spacing:.3em;color:var(--gold2)}
+  .sys-head h4{margin:4px 0 0;font-family:"Shippori Mincho B1",serif;font-size:20px;font-weight:700;color:#fff;letter-spacing:.02em}
+  .sys-list{list-style:none;margin:0;padding:18px 20px 22px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:520px){.sys-list{grid-template-columns:1fr}}
+  .sys-list li{display:flex;align-items:flex-start;gap:10px;background:var(--paper);border-radius:12px;padding:12px 14px;font-weight:500;font-size:14.5px;line-height:1.5;border:1px solid transparent;transition:.2s}
+  .sys-list li:hover{border-color:var(--gold);background:#fff}
+  .sys-list li i{font-style:normal;font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:13px;padding-top:2px;min-width:1.6em}
+  .keep-lead{margin:36px 0 14px;font-weight:700;color:var(--navy)}
+  .k-ai ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .k-ai li{background:#fff;border:1px solid #d9cdb0;color:var(--sub);font-size:13px;font-weight:700;padding:6px 13px;border-radius:999px}
+  .keep2{margin-top:0;display:grid;grid-template-columns:1fr auto 1.4fr;align-items:stretch;gap:18px}
+  @media(max-width:860px){.keep2{grid-template-columns:minmax(0,1fr)}.k-arrow{transform:rotate(90deg);justify-self:center}}
+  .k-side{border-radius:18px;padding:24px 28px}
+  .k-side .en{font-size:12px;letter-spacing:.3em;font-weight:700}
+  .k-side p{margin:6px 0 0;font-weight:700}
+  .k-ai{background:var(--paper);border:1px dashed #cdbf9c;color:var(--sub)}
+  .k-ai .en{color:var(--sub)}
+  .k-arrow{align-self:center;font-size:34px;color:var(--gold);font-weight:900}
+  .k-me{background:linear-gradient(150deg,#1f2a44,#141c30);color:#fff;border:1px solid var(--gold)}
+  .k-me .en{color:var(--gold2)}
+  .k-me ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .k-me li{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px}
+  .prof{display:grid;grid-template-columns:330px minmax(0,1fr);gap:48px;align-items:start}
+  @media(max-width:860px){.prof{grid-template-columns:minmax(0,1fr);gap:32px}}
+  .prof-card{position:sticky;top:96px;background:linear-gradient(160deg,#1f2a44,#141c30);color:#fff;border-radius:22px;padding:34px 30px;border:1px solid rgba(229,201,138,.5);box-shadow:0 30px 60px -32px rgba(20,28,48,.6);overflow:hidden}
+  @media(max-width:860px){.prof-card{position:static}}
+  .prof-card::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(229,201,138,.2),transparent 70%)}
+  .prof-card .en{font-size:10px;letter-spacing:.32em;color:var(--gold2)}
+  .prof-card .nm{font-family:"Shippori Mincho B1",serif;font-size:40px;margin-top:10px;line-height:1.2}
+  .prof-card .ttl{font-size:14px;color:#cfd5e3;margin-top:4px}
+  .prof-card blockquote{margin:24px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.16);font-family:"Shippori Mincho B1",serif;font-size:21px;line-height:1.7;color:var(--gold2)}
+  .beliefs{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+  .beliefs .bh{font-size:12px;letter-spacing:.12em;color:#aeb6c8;margin-bottom:8px}
+  .beliefs ul{list-style:none;margin:0;padding:0}
+  .beliefs li{font-size:14px;padding:6px 0 6px 18px;position:relative;color:#e9ecf3}
+  .beliefs li::before{content:"";position:absolute;left:0;top:14px;width:8px;height:2px;background:var(--gold)}
+  .story-lead{font-size:12px;letter-spacing:.32em;color:var(--gold);font-weight:700;margin-bottom:18px}
+  .tl{list-style:none;margin:0;padding:0 0 0 34px;position:relative}
+  .tl::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--gold2),var(--gold) 70%,var(--navy))}
+  .tl li{position:relative;padding:0 0 34px}
+  .tl li::before{content:"";position:absolute;left:-31px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--gold)}
+  .tl .ch{display:flex;align-items:baseline;gap:14px}
+  .tl .ch span{font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:15px;letter-spacing:.14em}
+  .tl .ch h4{margin:0;font-family:"Shippori Mincho B1",serif;font-size:24px;color:var(--navy)}
+  .tl p{margin:8px 0 0;color:var(--ink);line-height:1.95}
+  .tl li.now{padding-bottom:0}
+  .tl li.now::before{width:20px;height:20px;left:-34px;top:5px;background:linear-gradient(135deg,var(--gold2),var(--gold));border:0;box-shadow:0 0 0 6px rgba(201,162,74,.18)}
+  .tl li.now p{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:18px 22px}
+  .tl li.now b{display:block;font-family:"Shippori Mincho B1",serif;color:var(--navy);font-size:18px;margin:6px 0}
+  .facts{list-style:none;padding:0;margin:0 0 56px;display:flex;flex-wrap:wrap;gap:12px}
+  .facts li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-size:14px;font-weight:500}
+
+  section.dark{background:radial-gradient(1200px 500px at 80% -10%,#2a3758 0%,transparent 60%),linear-gradient(160deg,#0f1626,#1a2440);color:#e9ecf3}
+  section.dark h2{color:#fff}
+  section.dark .label{color:var(--gold2)}
+  .lead-d{margin:0 0 36px;color:#aeb6c8;font-size:15px}
+  .cases{display:grid;gap:28px}
+  .case{display:grid;grid-template-columns:340px 1fr;border-radius:20px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+  @media(max-width:860px){.case{grid-template-columns:minmax(0,1fr)}}
+  .case>*{min-width:0}
+  .case .vis{position:relative;padding:30px 30px 28px;color:#fff;background:linear-gradient(150deg,#1f2a44 0%,#141c30 70%);border-right:3px solid var(--gold);display:flex;flex-direction:column;justify-content:center;gap:14px}
+  @media(max-width:860px){.case .vis{border-right:0;border-bottom:3px solid var(--gold)}}
+  .case .vis::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(229,201,138,.18),transparent 70%)}
+  .case .no{font-family:"Shippori Mincho B1",serif;color:var(--gold2);font-size:13px;letter-spacing:.3em}
+  .stat{display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;gap:4px 10px;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+  .stat small{grid-column:1/-1;font-size:12px;color:#aeb6c8;letter-spacing:.08em}
+  .stat span{font-size:20px;color:#8f98ad;text-decoration:line-through;text-decoration-color:rgba(229,201,138,.6)}
+  .stat i{font-style:normal;color:var(--gold)}
+  .stat b{font-family:"Shippori Mincho B1",serif;font-size:44px;line-height:1;color:var(--gold2)}
+  .flow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 6px;counter-reset:f}
+  .flow li{position:relative;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(229,201,138,.45);color:#f3ead6}
+  .flow li:last-child{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);border-color:transparent}
+  .flow li:not(:last-child)::after{content:"›";margin-left:8px;color:var(--gold)}
+  .cap-d{font-size:13px;color:#aeb6c8;border-top:1px solid rgba(255,255,255,.14);padding-top:12px}
+  .case .body{padding:32px 36px}
+  @media(max-width:760px){.case .body{padding:26px 22px}}
+  .case .who{font-size:12px;letter-spacing:.12em;color:var(--gold);font-weight:700}
+  .case h3{font-family:"Shippori Mincho B1",serif;font-size:23px;line-height:1.5;margin:6px 0 16px;color:var(--navy)}
+  .case dl{margin:0;display:grid;grid-template-columns:7em 1fr;gap:10px 16px}
+  .case dt{font-size:13px;color:var(--sub);font-weight:700;padding-top:2px;border-left:3px solid var(--gold);padding-left:8px}
+  .case dd{margin:0}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .tags span{font-size:12px;padding:4px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--sub)}
+  .gain{display:flex;flex-wrap:wrap;gap:10px}
+  .gain span{background:var(--paper);border-radius:10px;padding:8px 14px;font-weight:700}
+  .gain b{color:var(--gold);font-family:"Shippori Mincho B1",serif;font-size:18px}
+
+  .profile{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start}
+  @media(max-width:760px){.profile{grid-template-columns:1fr;gap:20px}}
+  .profile .card{background:var(--navy2);color:#fff;border-radius:18px;padding:30px 26px;text-align:center}
+  .profile .card .nm{font-family:"Shippori Mincho B1",serif;font-size:28px}
+  .profile .card .ttl{font-size:12px;color:var(--gold2);letter-spacing:.18em;margin-top:6px}
+  .profile p{margin:0 0 16px}
+
+  .contact{background:linear-gradient(160deg,#101727,#1f2a44);color:#fff;text-align:center}
+  .contact h2{color:#fff}
+  .contact p{color:#cfd5e3;max-width:560px;margin:0 auto 36px}
+  .contact .note{font-size:12px;color:#8f99ae;margin-top:20px}
+
+  footer{background:#0d1322;color:#8f99ae;font-size:12px;padding:28px 0}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:#cfd5e3;text-decoration:none}
+  @media(max-width:760px){.eyebrow{display:none}.hero{padding-top:130px}.hero h1{line-height:1.5;font-size:28px;margin-top:0}.statement .quote{font-size:22px}}
+  @media(max-width:760px){.band .t{font-size:11px}h2{font-size:24px}}
+  .samples{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:760px){.samples{grid-template-columns:1fr}}
+  .sample{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .sample video,.sample img{display:block;width:100%;height:auto;background:#eef0f4;border-bottom:1px solid var(--line)}
+  .sample .cap{padding:20px 24px 24px}
+  .sample .kind{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+  .sample h3{font-family:"Shippori Mincho B1",serif;font-size:20px;line-height:1.5;margin:4px 0 6px;color:var(--navy)}
+  .sample p{margin:0;font-size:14px;color:var(--sub)}
+  .sample-note{margin:28px 0 0;font-size:14px;color:var(--sub)}
+  /* このページだけの形 */
+  .uses{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:860px){.uses{grid-template-columns:minmax(0,1fr)}}
+  .use{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 26px 24px;border-top:3px solid var(--gold)}
+  .use .k{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+  .use h3{font-family:"Shippori Mincho B1",serif;font-size:20px;line-height:1.5;margin:6px 0 8px;color:var(--navy)}
+  .use p{margin:0;font-size:14.5px;color:var(--sub);line-height:1.8}
+  .give{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:860px){.give{grid-template-columns:minmax(0,1fr)}}
+  .give div{background:var(--navy2);color:#fff;border-radius:16px;padding:24px 26px}
+  .give b{display:block;font-family:"Shippori Mincho B1",serif;font-size:19px;color:var(--gold2);margin-bottom:6px}
+  .give span{font-size:14px;color:#cfd5e3}
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:st}
+  @media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+  .steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;position:relative}
+  .steps li::before{counter-increment:st;content:"0" counter(st);font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:28px;line-height:1;display:block;margin-bottom:10px}
+  .steps h3{margin:0 0 6px;font-size:16.5px;color:var(--navy)}
+  .steps p{margin:0;font-size:14px;color:var(--sub);line-height:1.8}
+  .size{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  @media(max-width:860px){.size{grid-template-columns:minmax(0,1fr)}}
+  .size-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px}
+  .size-box h3{margin:0 0 10px;font-family:"Shippori Mincho B1",serif;font-size:22px;color:var(--navy)}
+  .size-box h3 small{font-family:"Noto Sans JP",sans-serif;font-size:13px;color:var(--gold);font-weight:700;letter-spacing:.12em;margin-left:10px}
+  .size-box ul{margin:0;padding:0;list-style:none}
+  .size-box li{padding:8px 0 8px 18px;border-bottom:1px solid #f0ebe0;position:relative;font-weight:500;font-size:15px}
+  .size-box li:last-child{border-bottom:none}
+  .size-box li::before{content:"";position:absolute;left:0;top:20px;width:8px;height:2px;background:var(--gold)}
+  .price{margin-top:28px;background:linear-gradient(150deg,#1f2a44,#141c30);color:#fff;border-radius:18px;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 32px;border:1px solid rgba(229,201,138,.5)}
+  .price .p{font-family:"Shippori Mincho B1",serif;font-size:40px;color:var(--gold2);line-height:1.1}
+  .price .p small{font-size:16px;color:#cfd5e3;margin-left:6px}
+  .price .d{font-size:14px;color:#cfd5e3;flex:1;min-width:240px}
+  .notfor{display:grid;gap:14px}
+  .notfor div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:18px 22px}
+  .notfor b{display:block;color:var(--navy)}
+  .notfor span{font-size:14px;color:var(--sub)}
+  .faq{display:grid;gap:14px}
+  .faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+  .faq summary{cursor:pointer;font-weight:700;color:var(--navy);list-style:none}
+  .faq summary::before{content:"Q.";font-family:"Shippori Mincho B1",serif;color:var(--gold);margin-right:10px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq p{margin:10px 0 0;color:var(--ink);font-size:15px}
+  .crumb{font-size:12px;color:#aeb6c8;margin-bottom:18px}
+  .crumb a{color:var(--gold2);text-decoration:none}
+  .hero h1.sub{font-size:clamp(28px,4.6vw,50px)}
+  /* 属人化のページだけの形 */
+  .prose{max-width:760px}
+  .prose p{margin:0 0 18px}
+  .prose b{color:var(--navy)}
+  .def{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:22px 26px;margin:0 0 28px;font-weight:500}
+  .def .k{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:700;display:block;margin-bottom:4px}
+  .why3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media(max-width:860px){.why3{grid-template-columns:minmax(0,1fr)}}
+  .why3 div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 24px}
+  .why3 b{display:block;font-family:"Shippori Mincho B1",serif;font-size:19px;color:var(--navy);margin-bottom:6px;line-height:1.5}
+  .why3 span{font-size:14.5px;color:var(--sub);line-height:1.85}
+  .example{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 28px}
+  .example .k{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:700}
+  .example table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14.5px}
+  .example th,.example td{border-bottom:1px solid #f0ebe0;padding:10px 8px;text-align:left;vertical-align:top}
+  .example th{color:var(--sub);font-size:12.5px;font-weight:700;letter-spacing:.06em}
+  .example td.h{color:var(--navy);font-weight:700}
+  .example td.ai{color:var(--gold);font-weight:700}
+  @media(max-width:640px){.example{padding:20px 16px}.example table{font-size:13.5px}}
+  .cta-box{background:linear-gradient(150deg,#1f2a44,#141c30);color:#fff;border-radius:20px;padding:36px 36px;border:1px solid rgba(229,201,138,.5)}
+  .cta-box h3{font-family:"Shippori Mincho B1",serif;font-size:24px;margin:0 0 10px;color:var(--gold2)}
+  .cta-box p{color:#cfd5e3;margin:0 0 24px}
+  .cta-box .cta{gap:14px}
+  @media(max-width:640px){.cta-box{padding:28px 22px}}
+  .hero h1.sub{font-size:clamp(28px,4.6vw,50px)}
+  nav ul a,.logo{white-space:nowrap}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="../">MASASHIO<span>AIしくみ化プロデューサー</span></a>
+    <ul>
+      <li><a href="#what">属人化とは</a></li>
+      <li><a href="#why">理由</a></li>
+      <li><a href="#steps">手順</a></li>
+      <li><a href="#keep">人に残す所</a></li>
+      <li><a href="#contact">ご相談</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="crumb"><a href="../">まさしおの紹介ページ</a> ／ 業務の属人化を解消する</div>
+    <div class="eyebrow">業務の属人化・引き継ぎに困っている方へ</div>
+    <h1 class="sub">あの人が辞めたら<br><span class="nw">止まる仕事を、</span><br><span class="nw"><em>渡せる形</em>に。</span></h1>
+    <p class="lead">「これ、私しかできないんですよ」。そう言う人がいる職場で、仕事を止めないために何から始めるか。業務の属人化の原因と、解消の手順を4段でまとめました。</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#steps">解消の手順を読む</a>
+      <a class="btn btn-ghost" href="#contact">相談する</a>
+    </div>
+  </div>
+</header>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="label">SCENE</div>
+    <h2>こんな場面に、心当たりはありませんか</h2>
+    <div class="pains">
+      <div class="pain">「来月で辞めます」と言われて、慌てて引き継ぎ資料を作ってもらっている</div>
+      <div class="pain">あの人が休むと、その仕事だけ止まる。電話で聞くしかない</div>
+      <div class="pain">引き継ぎ資料はあるのに、読んでもできない。結局、本人に聞いている</div>
+      <div class="pain">「自分がやった方が早い」と、社長や一人の職員が抱え続けている</div>
+    </div>
+  </div>
+</section>
+
+<section id="what">
+  <div class="wrap prose">
+    <div class="label">WHAT</div>
+    <h2>業務の属人化とは</h2>
+    <div class="def"><span class="k">ひと言でいうと</span>仕事のやり方が一人の頭の中にあって、ほかの人が代われない状態のことです。</div>
+    <p>属人化そのものは、悪いことばかりではありません。その人が長く工夫してきた結果で、誇りでもあります。困るのは、<b>その人が休む・辞める・忙しすぎる</b>ときに、仕事が止まることです。</p>
+    <p>そして、小さな職場ほど起きやすくなります。人が少ないので、一人が何役も持つからです。</p>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="label">WHY</div>
+    <h2>引き継ぎ資料だけでは、解けない理由</h2>
+    <p style="margin:0 0 28px;color:var(--sub);max-width:760px;">属人化の対策として、まず「引き継ぎ資料を作る」が選ばれます。ただ、資料を作っても、同じことがくり返されがちです。理由は3つあります。</p>
+    <div class="why3">
+      <div><b>判断が書かれていない</b><span>手順は書けても、「こういうときは、こうする」という判断は、本人も言葉にしていません。資料に残るのは、やり方の半分です。</span></div>
+      <div><b>辞める直前に作る</b><span>引き継ぎは、時間がいちばん無い時期に頼まれます。急いで作った資料は、本人にしか読めない形になりがちです。</span></div>
+      <div><b>作ったあと、直されない</b><span>仕事のやり方は変わっていきます。資料は直されないまま古くなり、また本人に聞くことになります。</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="steps">
+  <div class="wrap">
+    <div class="label">HOW</div>
+    <h2>属人化を解消する手順（4段）</h2>
+    <p style="margin:0 0 28px;color:var(--sub);max-width:760px;">資料を作る前に、仕事を分けます。分けてから、渡せる所をAIや手順に渡します。図にしてから、AIに渡す、という順番です。</p>
+    <ol class="steps">
+      <li><h3>仕事を書き出す</h3><p>1つの仕事を、始めから終わりまで並べます。1行ごとに「もとにするもの → 作業 → できるもの」の形で。</p></li>
+      <li><h3>2つに分ける</h3><p>各行を「毎回同じでよい所」と「その都度決める所」に分けます。属人化の正体は、たいてい後のほうです。</p></li>
+      <li><h3>同じ所を渡す</h3><p>毎回同じでよい所は、手順やひな形にして、AIに受け持たせます。ここは誰がやっても同じ結果になります。</p></li>
+      <li><h3>決め方を言葉にする</h3><p>その都度決める所は、人に残します。そのかわり「何を見て、どう決めるか」を一言ずつ書いておきます。</p></li>
+    </ol>
+
+    <div class="example">
+      <div class="k">たとえば：毎月のお知らせ文づくり</div>
+      <table>
+        <tr><th>もとにするもの</th><th>作業</th><th>できるもの</th><th>受け持ち</th></tr>
+        <tr><td>行事の予定・前の月の文</td><td>決まった形の文にする</td><td>お知らせの下書き</td><td class="ai">AI</td></tr>
+        <tr><td>下書き</td><td>日付と曜日を確かめる</td><td>確かめた下書き</td><td class="h">人</td></tr>
+        <tr><td>確かめた下書き</td><td>今月は何を強く伝えるか決める</td><td>出すお知らせ</td><td class="h">人（決め方：前の月に多かった問い合わせを見る）</td></tr>
+      </table>
+    </div>
+    <p class="sample-note">架空の例です。実際は、職場ごとに行の数も、分かれ方も違います。</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap prose">
+    <div class="label">HANDOVER</div>
+    <h2>引き継ぎ資料を、AIで作るときのコツ</h2>
+    <p><b>書いてもらうより、話してもらう。</b>忙しい人に資料を書いてもらうのは大変です。いつもの仕事を、始めから終わりまで話してもらい、その話をAIで手順の形にまとめると、本人の手間が減ります。</p>
+    <p><b>AIがまとめた手順は、ほかの人が試す。</b>本人が読むと、書いていない所も頭で補ってしまいます。その仕事をしたことがない人が、手順だけでやってみる。止まった所が、書き足りない所です。</p>
+    <p><b>止まった所を直すのは、その場で。</b>止まったら、本人に聞いて、手順に1行足します。これをくり返すと、資料が「読める資料」から「使える資料」に変わっていきます。</p>
+  </div>
+</section>
+
+<section id="keep">
+  <div class="wrap">
+    <div class="label">HUMAN</div>
+    <h2>AIに渡さないこと</h2>
+    <p style="margin:0 0 28px;color:var(--sub);max-width:760px;">属人化の解消は、全部をAIに任せることではありません。人に残す所を先に決めておくと、渡すのが怖くなくなります。</p>
+    <div class="notfor">
+      <div><b>最後に出すかどうか</b><span>お知らせ・書類・研修の中身を、外に出してよいか決めるのは人です。</span></div>
+      <div><b>中身の正しさ</b><span>制度や手順の正しさは、職場で確かめます。AIは下書きを作る係です。</span></div>
+      <div><b>その都度の判断</b><span>決め方は言葉にして残しますが、決めるのは人です。</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="label">MY CASE</div>
+    <h2>私自身も、この順番で手放してきました</h2>
+    <p style="max-width:760px;margin:0 0 28px;color:#cfd5e3;">本業で6つ、副業で8つの仕事を、Claude Code（AI）に移してきました。資料づくり、議事録、週報、本の原稿づくり、講座の動画づくりなどです。全部を渡したわけではありません。ページを公開するボタン、出す文のOK、何を変えるかの判断は、今も自分で決めています。</p>
+    <a class="btn btn-ghost" href="../#works">移した仕事の一覧を見る</a>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="label">FAQ</div>
+    <h2>よくある質問</h2>
+    <div class="faq">
+      <details><summary>本人が辞めるまで時間がありません。何から始めればいいですか</summary><p>全部の仕事ではなく、止まると困る仕事を1つだけ選びます。その1つを、始めから終わりまで話してもらい、手順の形にします。残りは、そのあと順番に進めます。</p></details>
+      <details><summary>本人が「言葉にできない」と言います</summary><p>「どう判断していますか」と聞くより、「この前は、なぜそうしましたか」と、実際の場面で聞くほうが言葉になりやすいです。</p></details>
+      <details><summary>AIに仕事の中身を渡して大丈夫ですか</summary><p>個人情報（利用者さま・お客さま・職員の名前など）は、消してから渡します。会社でAIを使ってよいかの決まりがある場合は、先に確かめてください。</p></details>
+      <details><summary>どの仕事から手をつけるのがよいですか</summary><p>①特定の人に頼っている ②同じ作業をくり返している ③決め方を言葉にできる。この3つがそろう仕事から始めると、進めやすいです。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="label">CONTACT</div>
+    <h2>ご相談</h2>
+    <p>手順は分かったけれど、手が回らない。そんなときは、ご相談ください。一人でやっている方には体験コース、スタッフのいる事業所には、仕組みづくりの支援（お試しは1つから）があります。</p>
+    <div class="cta" style="justify-content:center;">
+      <a class="btn btn-gold" href="https://docs.google.com/forms/d/14QPdcMa_BCa5eo779wVxkgBNQD_Sq0PtFqgqo_MC_iU/viewform">問い合わせフォームを開く</a>
+      <a class="btn btn-ghost" href="../shikumi/">事業所向けの支援を見る</a>
+    </div>
+    <div class="note">いただいた情報は、お問い合わせへの返事にだけ使います。</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© まさしお｜AIしくみ化プロデューサー　<a href="../">紹介ページへ</a></div>
+    <div><a href="https://x.com/masashi20555444">X（@masashi20555444）</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
