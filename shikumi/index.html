@@ -236,7 +236,8 @@
   .give div{background:var(--navy2);color:#fff;border-radius:16px;padding:24px 26px}
   .give b{display:block;font-family:"Shippori Mincho B1",serif;font-size:19px;color:var(--gold2);margin-bottom:6px}
   .give span{font-size:14px;color:#cfd5e3}
-  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:st}
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:st}
+  @media(max-width:1060px){.steps{grid-template-columns:repeat(3,1fr)}}
   @media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
   .steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;position:relative}
   .steps li::before{counter-increment:st;content:"0" counter(st);font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:28px;line-height:1;display:block;margin-bottom:10px}
@@ -374,9 +375,10 @@
     <div class="label">FLOW</div>
     <h2>進め方</h2>
     <ol class="steps">
-      <li><h3>困りごとと資料を伺う</h3><p>困っていることと、手元の資料（PDF・Word・紙の写真でも可）をお送りください。</p></li>
-      <li><h3>作るものを決める</h3><p>伺った内容から、体験コースで作る1つを一緒に決めます。</p></li>
-      <li><h3>形を先にお見せする</h3><p>構成やひな形の項目を、作る前にお見せします。ここで直せます。</p></li>
+      <li><h3>ご相談（無料）</h3><p>問い合わせフォームから、困っていることをお送りください。手元の資料（PDF・Word・紙の写真でも可）も伺います。</p></li>
+      <li><h3>作るものを決める</h3><p>伺った内容から、体験コースで作る1つと大きさを一緒に決めます。お受けできない内容のときは、ここでお伝えします。</p></li>
+      <li><h3>お支払い</h3><p>作るものが決まってから、20,000円（税込）をご請求します。お支払いの方法は、ご相談のときにご案内します。</p></li>
+      <li><h3>形を先に見せる</h3><p>構成やひな形の項目を、作る前にお見せします。ここで直せます。</p></li>
       <li><h3>作ってお届けする</h3><p>お届けのあと、1回直します。使い方の説明と、次の一覧も付けます。</p></li>
     </ol>
   </div>
@@ -394,7 +396,7 @@
     </div>
     <div class="price">
       <div class="p">20,000円<small>（税込・1事業所1回）</small></div>
-      <div class="d">お届けは、資料と伺った内容がそろってから14日ほど。1年分の研修など大きなものは、体験コースのあと、何か月かに分けて進めます。体験コースだけで終えていただいても、まったく構いません。事業所あての適格請求書（インボイス）をお出しします。</div>
+      <div class="d">お届けは、資料と伺った内容がそろってから14日ほど。1年分の研修など大きなものは、体験コースのあと、何か月かに分けて進めます。体験コースだけで終えていただいても、まったく構いません。事業所あての適格請求書（インボイス）をお出しします。お支払いは、ご相談で作るものを決めたあとです。</div>
     </div>
   </div>
 </section>
@@ -431,7 +433,7 @@
   <div class="wrap">
     <div class="label">CONTACT</div>
     <h2>お問い合わせ</h2>
-    <p>困っていることを、1つ聞かせてください。フォームの「どちらに近いか」は「任せたい」をお選びください。</p>
+    <p>まずは無料のご相談から。困っていることを、1つ聞かせてください。フォームの「どちらに近いか」は「任せたい」をお選びください。お支払いは、作るものを決めたあとです。</p>
     <a class="btn btn-gold" href="https://docs.google.com/forms/d/14QPdcMa_BCa5eo779wVxkgBNQD_Sq0PtFqgqo_MC_iU/viewform">問い合わせフォームを開く</a>
     <div class="note">いただいた情報は、お問い合わせへの返事にだけ使います。</div>
   </div>
