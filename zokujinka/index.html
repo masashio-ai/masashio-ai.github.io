@@ -294,6 +294,10 @@
   @media(max-width:640px){.cta-box{padding:28px 22px}}
   .hero h1.sub{font-size:clamp(28px,4.6vw,50px)}
   nav ul a,.logo{white-space:nowrap}
+  footer .foot-links{display:flex;flex-wrap:wrap;gap:10px 18px;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08)}
+  footer .foot-links a{color:#cfd5e3}
+  nav ul a,.logo{white-space:nowrap}
+  @media(max-width:1000px){nav ul{gap:18px}.logo span{display:none}}
 </style>
 </head>
 <body>
@@ -302,11 +306,13 @@
   <div class="wrap">
     <a class="logo" href="../">MASASHIO<span>AIしくみ化プロデューサー</span></a>
     <ul>
-      <li><a href="#what">属人化とは</a></li>
-      <li><a href="#why">理由</a></li>
-      <li><a href="#steps">手順</a></li>
-      <li><a href="#keep">人に残す所</a></li>
-      <li><a href="#contact">ご相談</a></li>
+      <li><a href="../#kojin">個人向け</a></li>
+      <li><a href="../#houjin">法人向け</a></li>
+      <li><a href="../#samples">作例</a></li>
+      <li><a href="../#works">実績</a></li>
+      <li><a href="../#profile">プロフィール</a></li>
+      <li><a href="../#contact">お問い合わせ</a></li>
+      <li><a href="../zokujinka/">読みもの</a></li>
     </ul>
   </div>
 </nav>
@@ -405,15 +411,7 @@
       <div><b>中身の正しさ</b><span>制度や手順の正しさは、職場で確かめます。AIは下書きを作る係です。</span></div>
       <div><b>その都度の判断</b><span>決め方は言葉にして残しますが、決めるのは人です。</span></div>
     </div>
-  </div>
-</section>
-
-<section class="dark">
-  <div class="wrap">
-    <div class="label">MY CASE</div>
-    <h2>私自身も、この順番で手放してきました</h2>
-    <p style="max-width:760px;margin:0 0 28px;color:#cfd5e3;">本業で6つ、副業で8つの仕事を、Claude Code（AI）に移してきました。資料づくり、議事録、週報、本の原稿づくり、講座の動画づくりなどです。全部を渡したわけではありません。ページを公開するボタン、出す文のOK、何を変えるかの判断は、今も自分で決めています。</p>
-    <a class="btn btn-ghost" href="../#works">移した仕事の一覧を見る</a>
+    <p class="sample-note">私自身も、本業と副業の仕事をこの順番でAIに移してきました。移した仕事と、人に残した所は<a href="../#works">実績</a>にまとめています。</p>
   </div>
 </section>
 
@@ -444,8 +442,9 @@
 </section>
 
 <footer>
+  <div class="wrap foot-links"><a href="../#kojin">個人向け</a>　<a href="../#houjin">法人向け</a>　<a href="../#samples">作例</a>　<a href="../#works">実績</a>　<a href="../#profile">プロフィール</a>　<a href="../#contact">お問い合わせ</a>　<a href="../zokujinka/">読みもの</a></div>
   <div class="wrap">
-    <div>© まさしお｜AIしくみ化プロデューサー　<a href="../">紹介ページへ</a></div>
+    <div>© まさしお｜AIしくみ化プロデューサー</div>
     <div><a href="https://x.com/masashi20555444">X（@masashi20555444）</a></div>
   </div>
 </footer>
