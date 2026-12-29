@@ -335,24 +335,19 @@ footer{background:#fff;color:#566074;border-top:1px solid #d3e2f5}footer a,foote
 .guide{background:#dcebff;color:#12305c;border-color:#d3e2f5}.guide b{color:#12305c}.guide .g-k{color:#0b55ab}.guide .g-s{color:#48536a}
 .quick{background:#f1f7ff}
   /* 明るい色 ここまで */
-</style>
+
+nav{position:static;background:#fff;border-bottom:1px solid #e4ecf7}nav .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{color:#12305c;font-weight:700;font-size:17px;letter-spacing:.04em;text-decoration:none;white-space:nowrap}.logo span{color:#566074;font-weight:500;font-size:13px;margin-left:12px;letter-spacing:.02em}
+nav ul{list-style:none;display:flex;align-items:center;gap:28px;margin:0;padding:0}nav ul a{color:#2a3342;text-decoration:none;font-size:15px;letter-spacing:0;white-space:nowrap}
+nav ul a.go{background:#0f63c4;color:#fff;padding:9px 20px;border-radius:999px;font-weight:700}nav ul a.go:hover{background:#12305c;color:#fff}
+@media(max-width:760px){.logo span{display:none}nav .wrap{height:60px}nav ul{display:flex;gap:16px}nav ul a{font-size:14px}nav ul a.go{padding:7px 14px}nav ul li:first-child{display:none}}
+footer{background:#fff;color:#566074;border-top:1px solid #e4ecf7;font-size:14px;padding:28px 0}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}footer .wrap>div:first-child{display:flex;flex-wrap:wrap;gap:8px 24px}footer a{color:#3b4658;text-decoration:none}
+.hero{padding:72px 0 80px}@media(max-width:760px){.hero{padding:48px 0 56px}}</style>
 </head>
 <body>
 
-<nav>
-  <div class="wrap">
-    <a class="logo" href="../">MASASHIO<span>AIしくみ化プロデューサー</span></a>
-    <ul>
-      <li><a href="../#kojin">個人向け</a></li>
-      <li><a href="../#houjin">法人向け</a></li>
-      <li><a href="../#samples">作例</a></li>
-      <li><a href="../#works">実績</a></li>
-      <li><a href="../#profile">プロフィール</a></li>
-      <li><a href="../#contact">お問い合わせ</a></li>
-      <li><a href="../zokujinka/">読みもの</a></li>
-    </ul>
-  </div>
-</nav>
+<nav><div class="wrap"><a class="logo" href="../">まさしお<span>AIしくみ化プロデューサー</span></a>
+<ul><li><a href="../#service">体験コース</a></li><li><a href="../sakurei/">作例</a></li><li><a href="../jisseki/">実績</a></li><li><a class="go" href="../#contact">相談する</a></li></ul></div></nav>
 
 <header class="hero">
   <div class="wrap">
@@ -448,7 +443,7 @@ footer{background:#fff;color:#566074;border-top:1px solid #d3e2f5}footer a,foote
       <div><b>中身の正しさ</b><span>制度や手順の正しさは、職場で確かめます。AIは下書きを作る係です。</span></div>
       <div><b>その都度の判断</b><span>決め方は言葉にして残しますが、決めるのは人です。</span></div>
     </div>
-    <p class="sample-note">私自身も、本業と副業の仕事をこの順番でAIに移してきました。移した仕事と、人に残した所は<a href="../#works">実績</a>にまとめています。</p>
+    <p class="sample-note">私自身も、本業と副業の仕事をこの順番でAIに移してきました。移した仕事と、人に残した所は<a href="../jisseki/#systems">実績</a>にまとめています。</p>
   </div>
 </section>
 
@@ -478,13 +473,7 @@ footer{background:#fff;color:#566074;border-top:1px solid #d3e2f5}footer a,foote
   </div>
 </section>
 
-<footer>
-  <div class="wrap foot-links"><a href="../#kojin">個人向け</a>　<a href="../#houjin">法人向け</a>　<a href="../#samples">作例</a>　<a href="../#works">実績</a>　<a href="../#profile">プロフィール</a>　<a href="../#contact">お問い合わせ</a>　<a href="../zokujinka/">読みもの</a></div>
-  <div class="wrap">
-    <div>© まさしお｜AIしくみ化プロデューサー</div>
-    <div><a href="https://x.com/masashi20555444">X（@masashi20555444）</a></div>
-  </div>
-</footer>
+<footer><div class="wrap"><div><a href="../shikumi/">法人向け</a><a href="../sakurei/">作例</a><a href="../jisseki/">実績・プロフィール</a><a href="../zokujinka/">読みもの</a><a href="https://x.com/masashi20555444">X</a></div><div>© まさしお</div></div></footer>
 
 </body>
 </html>
