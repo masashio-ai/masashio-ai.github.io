@@ -36,6 +36,14 @@ dt{color:var(--blue)}
 dd{margin:0 0 14px}
 .care{margin-top:26px;padding:16px 20px;background:var(--pale);border-radius:8px}
 .care p{margin:0}
+.course{margin-top:48px;padding:28px;border:3px solid var(--blue);border-radius:12px}
+.course.next{margin-top:28px}
+.course ul{margin:0 0 14px;padding-left:1.3em}
+.course table{width:100%;border-collapse:collapse;margin:0 0 16px}
+.course th,.course td{border-top:1px solid var(--line);padding:10px 4px;text-align:left;vertical-align:top}
+.course th{width:8em;color:var(--blue)}
+.course h3{font-size:17px;margin:0 0 4px}
+.course .btn{margin-top:8px}
 .more{margin-top:48px;padding:32px 0 40px;border-top:1px solid var(--line);font-size:15px;color:var(--sub)}
 .more h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
 .more p{margin:0 0 4px}
@@ -51,6 +59,7 @@ footer{padding:18px 0 32px;font-size:14px;color:var(--sub)}
  h1{font-size:25px}
  .lead{flex-basis:100%}
  .btn{display:block;text-align:center;margin-top:16px}
+ .course{padding:20px 16px}
 }
 </style>
 </head>
@@ -73,6 +82,32 @@ footer{padding:18px 0 32px;font-size:14px;color:var(--sub)}
       <li><b>資料をそろえて、読んでもらう</b>AIに渡す資料を一覧にし、職員に読んでもらった日と、直した所を書きます。</li>
     </ol>
   </section>
+  <section class="course" id="course">
+    <h2>会社の作業を、AIで回る形にしたい方へ</h2>
+    <p>毎年くり返す研修、読まれないマニュアル、毎回一から作る書類や報告。社長や管理職の方が抱えている作業を1つ、AIで回る形にしてお渡しします。<b>作業は、こちらで行います。</b></p>
+    <p>どこから手をつければよいか迷うときは、<b>ご相談（無料）</b>からどうぞ。書き込みシートに書いたものがあれば、そのまま相談の材料になります。</p>
+    <table>
+      <tr><th>はじめの1つ</th><td>「事業所の作業を、AIに任せる体験コース」で、作業を1つ形にします</td></tr>
+      <tr><th>値段</th><td>20,000円（税込・1事業所1回）。お支払いは、作るものを決めたあとです</td></tr>
+      <tr><th>お渡しするもの</th><td>できあがったもの、次からの使い方（1枚）、次に任せられそうなことの一覧（1枚）</td></tr>
+      <tr><th>お届け</th><td>資料と伺った内容がそろってから、14日ほど</td></tr>
+      <tr><th>業種</th><td>スタッフのいる事業所なら、業種は問いません</td></tr>
+    </table>
+    <a class="btn" href="https://masashio-ai.github.io/shikumi/">ご相談（無料）のページを見る</a>
+  </section>
+  <section class="course next">
+    <h2>自分の仕事を、自分でAIに任せてみたい方へ</h2>
+    <p>シートの「手順の表」まで書けたら、次は、AIの行を実際に任せてみる番です。</p>
+    <p>そこから先を私と一緒に進めたい方には、<b>個人向けの体験コース</b>があります。会社にお勤めの方も受けられます。<b>AIへの指示書は、最初の1つを私が作ってみます。動かして直すのはあなたで、止まった所は一緒に直します。</b></p>
+    <table>
+      <tr><th>はじめの1つ</th><td>「自分の仕事を、AIで回す体験コース」で、仕事を1つ、最後まで一度動く所まで進めます</td></tr>
+      <tr><th>値段</th><td>5,000円（税込）。ほかに、ClaudeのPro以上の契約が要ります</td></tr>
+      <tr><th>期間</th><td>1か月。オンラインの面談が2回（各60分）。途中の相談は、メールかLINEで</td></tr>
+      <tr><th>かかる時間</th><td>面談のほかに、週2〜3時間ほど</td></tr>
+      <tr><th>要るもの</th><td>くり返している仕事1つと、その材料。会社の資料を使うときは、先に会社の決まりを確かめてください</td></tr>
+    </table>
+    <a class="btn" href="https://masashio.net/p/r/z6fMRZPi">体験コースのページを見る</a>
+  </section>
   <section>
     <h2>ファイルに入っているもの</h2>
     <dl>
@@ -88,11 +123,6 @@ footer{padding:18px 0 32px;font-size:14px;color:var(--sub)}
       <h2>続きのお知らせを受け取りたい方へ</h2>
       <p>シリーズの次の本や、ご相談・体験コースのご案内を、メールでお送りします。無料で、いつでも解除できます。</p>
       <a href="https://masashio.net/p/r/6Odsrgf5">メルマガに登録する（無料）</a>
-    </div>
-    <div>
-      <h2>自分の会社の作業で考えたい方へ</h2>
-      <p>どこから手をつければよいか、一緒に考えます。シートに書いたものがあれば、そのまま相談の材料になります。</p>
-      <a href="https://masashio-ai.github.io/shikumi/">ご相談（無料）のページを見る</a>
     </div>
   </div>
 </main>
